@@ -6,6 +6,45 @@
   <title>GOODSAN | Ar-Ge, Hibe ve Teşvik Danışmanlığı</title>
   <meta name="description" content="GOODSAN Ar-Ge Danışmanlık: TÜBİTAK, KOSGEB, uluslararası programlar, yatırım teşvikleri ve ihracat desteklerinde uçtan uca kurumsal danışmanlık." />
 
+  <meta name="theme-color" content="#2B3D4F" />
+  <link rel="canonical" href="https://arifarinmis.github.io/goodsan/" />
+  <link rel="icon" type="image/png" href="assets/logo.png" />
+  <link rel="apple-touch-icon" href="assets/logo.png" />
+
+  <!-- Sosyal medya paylaşım önizlemesi (LinkedIn, WhatsApp, X) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="tr_TR" />
+  <meta property="og:site_name" content="GOODSAN Ar-Ge Danışmanlık" />
+  <meta property="og:title" content="GOODSAN | Ar-Ge, Hibe ve Teşvik Danışmanlığı" />
+  <meta property="og:description" content="TÜBİTAK, KOSGEB, uluslararası programlar, yatırım teşvikleri ve ihracat desteklerinde uçtan uca kurumsal danışmanlık." />
+  <meta property="og:url" content="https://arifarinmis.github.io/goodsan/" />
+  <meta property="og:image" content="https://arifarinmis.github.io/goodsan/assets/img/pexels-3183150.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <!-- Yapılandırılmış veri (Google işletme bilgisi) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "GOODSAN Ar-Ge Danışmanlık",
+    "description": "Ar-Ge, hibe ve teşvik danışmanlığı: TÜBİTAK, KOSGEB, uluslararası programlar, yatırım teşvikleri ve ihracat destekleri.",
+    "url": "https://arifarinmis.github.io/goodsan/",
+    "logo": "https://arifarinmis.github.io/goodsan/assets/logo.png",
+    "image": "https://arifarinmis.github.io/goodsan/assets/img/pexels-3183150.jpg",
+    "telephone": "+90 554 659 76 84",
+    "email": "sara@goodsanarge.com",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Beştepe Mah. Nergiz Sok. No: 7/2 İç Kapı: 32, Söğütözü",
+      "postalCode": "06560",
+      "addressLocality": "Yenimahalle",
+      "addressRegion": "Ankara",
+      "addressCountry": "TR"
+    },
+    "areaServed": "TR"
+  }
+  </script>
+
   <!-- Google Fonts: Plus Jakarta Sans, Inter & Playfair Display -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -14,39 +53,8 @@
   <!-- Lenis Smooth Scroll (iOS benzeri yumuşak ataletli kaydırma) -->
   <script src="https://cdn.jsdelivr.net/npm/lenis@1.3.27/dist/lenis.min.js"></script>
 
-  <!-- Tailwind CSS CDN -->
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          fontFamily: {
-            sans: ['Inter', 'sans-serif'],
-            display: ['"Plus Jakarta Sans"', 'sans-serif'],
-            serif: ['"Playfair Display"', 'Georgia', 'serif'],
-          },
-          colors: {
-            brand: {
-              slate: '#2B3D4F',
-              navy: '#1E293B',
-              dark: '#0F172A',
-              blue: '#2563EB',
-              blueHover: '#1D4ED8',
-              soft: '#EFF6FF',
-              bg: '#F8FAFC',
-              border: '#E2E8F0',
-              muted: '#64748B',
-            }
-          },
-          boxShadow: {
-            'card': '0 1px 3px 0 rgba(15, 23, 42, 0.04), 0 1px 2px -1px rgba(15, 23, 42, 0.04)',
-            'card-hover': '0 12px 24px -8px rgba(15, 23, 42, 0.08), 0 4px 8px -4px rgba(15, 23, 42, 0.04)',
-            'dropdown': '0 20px 35px -10px rgba(15, 23, 42, 0.12), 0 4px 12px -4px rgba(15, 23, 42, 0.06)',
-          }
-        }
-      }
-    };
-  </script>
+  <!-- Derlenmiş Tailwind CSS (npm run build ile üretilir) -->
+  <link rel="stylesheet" href="assets/styles.css" />
 
   <style>
     /* Lenis yumuşak kaydırma temel kuralları */
@@ -159,6 +167,18 @@
     .page-animate {
       animation: pageFadeIn 0.3s ease-out forwards;
     }
+
+    /* Hareket azaltma tercihine saygı */
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+      .reveal { opacity: 1; transform: none; }
+      .marquee-track { animation: none !important; }
+    }
   </style>
 </head>
 <body class="min-h-screen flex flex-col bg-white text-brand-dark selection:bg-brand-soft selection:text-brand-blue">
@@ -259,7 +279,7 @@
           </button>
 
           <!-- Mobil Hamburger Butonu -->
-          <button type="button" id="mobile-menu-btn" onclick="toggleMobileMenu()" aria-label="Menüyü Aç"
+          <button type="button" id="mobile-menu-btn" onclick="toggleMobileMenu()" aria-label="Menüyü Aç" aria-expanded="false" aria-controls="mobile-menu"
                   class="lg:hidden p-2.5 rounded-xl border border-brand-border text-brand-slate hover:bg-brand-bg transition-colors">
             <svg id="hamburger-icon" class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
               <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
@@ -398,11 +418,11 @@
   <!-- =========================================================
        EVRENSEL MODAL (AKTİVİTE DETAYI / KVKK / ÇEREZ)
   ========================================================== -->
-  <div id="global-modal" data-lenis-prevent class="fixed inset-0 z-[100] hidden items-center justify-center p-4 bg-brand-dark/60 backdrop-blur-sm">
+  <div id="global-modal" data-lenis-prevent role="dialog" aria-modal="true" aria-labelledby="modal-title" class="fixed inset-0 z-[100] hidden items-center justify-center p-4 bg-brand-dark/60 backdrop-blur-sm">
     <div class="bg-white rounded-2xl max-w-2xl w-full max-h-[85vh] flex flex-col shadow-2xl border border-brand-border overflow-hidden">
       <div class="flex items-center justify-between px-6 py-4 border-b border-brand-border bg-brand-bg">
         <h3 id="modal-title" class="text-lg font-bold text-brand-dark">Başlık</h3>
-        <button type="button" onclick="closeModal()" class="p-2 rounded-lg text-brand-muted hover:text-brand-dark hover:bg-white transition-colors" aria-label="Kapat">
+        <button type="button" id="modal-close-btn" onclick="closeModal()" class="p-2 rounded-lg text-brand-muted hover:text-brand-dark hover:bg-white transition-colors" aria-label="Kapat">
           <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
             <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
           </svg>
@@ -430,8 +450,8 @@
     /* -----------------------------------------------------------
        1. GOODSAN KURUMSAL LOGO (ANA & FOOTER ZIT RENKLİ VERSİYON)
     ------------------------------------------------------------ */
-    const GOODSAN_LOGO_MAIN = 'data:image/png;base64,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';
-    const GOODSAN_LOGO_ZIT = 'data:image/png;base64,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';
+    const GOODSAN_LOGO_MAIN = 'assets/logo.png';
+    const GOODSAN_LOGO_ZIT = 'assets/logo-light.png';
 
     function getGoodsanLogo(variant = 'dark', placement = 'navbar') {
       const isLight = variant === 'light';
@@ -492,7 +512,7 @@
         slug: 'tubitak',
         num: '01',
         name: 'TÜBİTAK',
-        image: 'https://images.pexels.com/photos/2280571/pexels-photo-2280571.jpeg?auto=compress&cs=tinysrgb&w=1000',
+        image: 'assets/img/pexels-2280571.jpg',
         accent: 'bg-blue-600/90 text-white',
         shortDesc: 'TEYDEB, yeşil dönüşüm ve ARDEB programlarıyla Ar-Ge ve yenilik projeleri.',
         fullDesc: 'Yeni ürün, süreç ve teknoloji geliştiren sanayi kuruluşları, KOBİ\'ler ve girişimler için TEYDEB Ar-Ge destekleri; sanayide yeşil dönüşüm çağrıları ve ARDEB araştırma programları. Doğru programı seçmekten proje yazımına, raporlamadan sonuçlandırmaya kadar süreci birlikte yürütüyoruz.',
@@ -537,7 +557,7 @@
         slug: 'uluslararasi',
         num: '02',
         name: 'Uluslararası Programlar',
-        image: 'https://images.pexels.com/photos/3183197/pexels-photo-3183197.jpeg?auto=compress&cs=tinysrgb&w=1000',
+        image: 'assets/img/pexels-3183197.jpg',
         accent: 'bg-indigo-600/90 text-white',
         shortDesc: '1509, Ufuk Avrupa ve EUREKA-Eurostars ile uluslararası ortaklı Ar-Ge.',
         fullDesc: 'Yurt dışı ortaklarla yürütülen Ar-Ge projeleri için TÜBİTAK 1509, Ufuk Avrupa (Horizon Europe) ve EUREKA-Eurostars çağrıları; konsorsiyum ortaklık kurgusundan başvuru ve raporlamaya kadar uçtan uca destek.',
@@ -565,7 +585,7 @@
         slug: 'kosgeb',
         num: '03',
         name: 'KOSGEB',
-        image: 'https://images.pexels.com/photos/3184418/pexels-photo-3184418.jpeg?auto=compress&cs=tinysrgb&w=1000',
+        image: 'assets/img/pexels-3184418.jpg',
         accent: 'bg-emerald-600/90 text-white',
         shortDesc: 'Girişimcilik, yeşil sanayi, teknolojik ürün yatırımı ve stratejik ürün destekleri.',
         fullDesc: 'KOBİ\'ler ve girişimciler için girişimcilik, yeşil sanayi, teknolojik ürün yatırımı (TEKNOYATIRIM), stratejik ürün ve TEKMER destek programlarında başvuru ve süreç yönetimi.',
@@ -593,7 +613,7 @@
         slug: 'yatirim-bolgesel',
         num: '04',
         name: 'Yatırım ve Bölgesel Destekler',
-        image: 'https://images.pexels.com/photos/257700/pexels-photo-257700.jpeg?auto=compress&cs=tinysrgb&w=1000',
+        image: 'assets/img/pexels-257700.jpg',
         accent: 'bg-amber-500/95 text-white',
         shortDesc: 'Yatırım teşvik, HAMLE, teknokent, kalkınma ajansı ve IPARD destekleri.',
         fullDesc: 'Makine-teçhizat ve tesis yatırımları için Yatırım Teşvik Belgesi, Teknoloji Odaklı Sanayi Hamlesi (HAMLE), teknokent ve TEKMER avantajları, kalkınma ajansı mali destekleri ve TKDK IPARD hibeleri.',
@@ -620,7 +640,7 @@
         slug: 'ihracat',
         num: '05',
         name: 'İhracat',
-        image: 'https://images.pexels.com/photos/906494/pexels-photo-906494.jpeg?auto=compress&cs=tinysrgb&w=1000',
+        image: 'assets/img/pexels-906494.jpg',
         accent: 'bg-cyan-600/90 text-white',
         shortDesc: 'Ticaret Bakanlığı ihracat destekleri ve Turquality markalaşma programı.',
         fullDesc: 'İmalat ve bilişim/hizmet sektörlerine yönelik Ticaret Bakanlığı ihracat destekleri, yurt dışı pazarlama, fuar, reklam, birim kira destekleri ve küresel markalaşma için Turquality programı.',
@@ -646,7 +666,7 @@
         slug: 'dijital-donusum',
         num: '06',
         name: 'Dijital Dönüşüm ve Bakanlık Ar-Ge',
-        image: 'https://images.pexels.com/photos/3861969/pexels-photo-3861969.jpeg?auto=compress&cs=tinysrgb&w=1000',
+        image: 'assets/img/pexels-3861969.jpg',
         accent: 'bg-violet-600/90 text-white',
         shortDesc: 'Dijital dönüşüm programları ve UDHAM Ar-Ge destekleri.',
         fullDesc: 'KOBİ\'ler ve sanayi kuruluşları için Sanayi ve Teknoloji Bakanlığı ile KOSGEB dijital dönüşüm programları; ulaştırma, denizcilik ve haberleşme alanında UDHAM Ar-Ge destekleri.',
@@ -672,7 +692,7 @@
         slug: 'arge-tasarim-merkezi',
         num: '07',
         name: 'Ar-Ge ve Tasarım Merkezi',
-        image: 'https://images.pexels.com/photos/3861958/pexels-photo-3861958.jpeg?auto=compress&cs=tinysrgb&w=1200',
+        image: 'assets/img/pexels-3861958.jpg',
         accent: 'bg-teal-600/90 text-white',
         shortDesc: 'Ar-Ge ve Tasarım Merkezi kuruluş ve süreç danışmanlığı.',
         fullDesc: '5746 sayılı Kanun kapsamında Ar-Ge ve Tasarım Merkezi kuruluşu, bakanlık belgelendirme süreçleri, yıllık faaliyet raporu hazırlığı ve merkez faaliyetlerinin yürütülmesinde uçtan uca danışmanlık.',
@@ -724,7 +744,7 @@
         date: '18.12.2026',
         meta: 'Online (Zoom)',
         actionLabel: 'Kayıt ol',
-        image: 'https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=800&q=80',
+        image: 'assets/img/unsplash-1540575467063-178a50c2df87.jpg',
         content: 'Bu çevrimiçi seminerde TÜBİTAK 1832 çağrısının başvuru koşulları, uygun harcama kalemleri, karbon ayak izi azaltım metrikleri ve hakem değerlendirme sürecinde dikkat edilmesi gereken kritik noktalar Sara Gemalmaz, PMP® tarafından aktarılacaktır.'
       },
       {
@@ -736,7 +756,7 @@
         date: '20.11.2026',
         meta: 'Son başvuru: 15.12.2026',
         actionLabel: 'Detaylar',
-        image: 'https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=800&q=80',
+        image: 'assets/img/unsplash-1497366216548-37526070297c.jpg',
         content: 'KOSGEB Yeşil Sanayi Destek Programı kapsamında KOBİ\'lerin enerji verimliliği ve yenilenebilir enerji yatırımlarına yönelik destek üst limitleri güncellendi. Uygunluk analizi ve başvuru dosyası hazırlığı için telefon, WhatsApp veya e-posta üzerinden bize ulaşabilirsiniz.'
       },
       {
@@ -748,7 +768,7 @@
         date: '12.11.2026',
         meta: '5 dk okuma',
         actionLabel: 'Oku',
-        image: 'https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?auto=format&fit=crop&w=800&q=80',
+        image: 'assets/img/unsplash-1473341304170-971dccb5ac1e.jpg',
         content: 'Avrupa Yeşil Mutabakatı ve SKDM yükümlülükleri, Türk sanayicisi için hem bir uyum süreci hem de rekabet avantajı fırsatı sunuyor. Bu yazıda emisyon azaltımı, enerji verimliliği ve döngüsel ekonomi projelerinizi hangi ulusal ve uluslararası fonlarla finanse edebileceğinizi özetledik.'
       },
       {
@@ -760,7 +780,7 @@
         date: '26.12.2026',
         meta: 'Gazi Teknopark, Ankara',
         actionLabel: 'Kayıt ol',
-        image: 'https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=800&q=80',
+        image: 'assets/img/unsplash-1552664730-d307ca884978.jpg',
         content: 'Ar-Ge projelerinin teknik başarısı kadar mali mevzuata uygun raporlanması da hibe kesintilerinin önüne geçmek için kritiktir. Bu atölyede personel giderleri, hizmet alımları ve alet-teçhizat kalemlerinin doğru belgelendirilmesi ele alınacaktır.'
       },
       {
@@ -772,7 +792,7 @@
         date: '05.11.2026',
         meta: 'TÜBİTAK 1709 / Eurostars',
         actionLabel: 'Oku',
-        image: 'https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=800&q=80',
+        image: 'assets/img/unsplash-1522071820081-009f0129c71c.jpg',
         content: 'EUREKA-Eurostars programı, Ar-Ge odaklı KOBİ\'lerin uluslararası pazarlara açılması için en etkili hibe mekanizmalarından biridir. Bilgi notumuzda konsorsiyum sözleşmesi, fikri mülkiyet paylaşımı ve ulusal fonlama kurallarını bulabilirsiniz.'
       },
       {
@@ -784,7 +804,7 @@
         date: '28.10.2026',
         meta: '4 dk okuma',
         actionLabel: 'Oku',
-        image: 'https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=800&q=80',
+        image: 'assets/img/unsplash-1581091226825-a6a2a5aee158.jpg',
         content: 'Yatırım Teşvik Belgesi genel ve bölgesel yatırımlarda hızlı vergi avantajı sağlarken, Teknoloji Odaklı Sanayi Hamlesi (HAMLE) öncelikli ürün listesinde yer alan yüksek katma değerli yatırımlar için Ar-Ge ve yatırım desteklerini tek pencerede birleştirir.'
       }
     ];
@@ -827,6 +847,8 @@
     let activeCallIndex = 0;
     let activeActivityFilter = 'Tümü';
     let isMarqueePaused = false;
+    let lastFocusedBeforeModal = null;
+    const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
     /* -----------------------------------------------------------
        8. YARDIMCI FONKSİYONLAR
@@ -853,6 +875,8 @@
       modal.classList.add('flex');
       document.body.style.overflow = 'hidden';
       if (typeof lenisInstance !== 'undefined' && lenisInstance) lenisInstance.stop();
+      lastFocusedBeforeModal = document.activeElement;
+      document.getElementById('modal-close-btn').focus();
     }
 
     function closeModal() {
@@ -861,6 +885,12 @@
       modal.classList.remove('flex');
       document.body.style.overflow = '';
       if (typeof lenisInstance !== 'undefined' && lenisInstance) lenisInstance.start();
+      if (lastFocusedBeforeModal && document.contains(lastFocusedBeforeModal)) lastFocusedBeforeModal.focus();
+      lastFocusedBeforeModal = null;
+    }
+
+    function isModalOpen() {
+      return !document.getElementById('global-modal').classList.contains('hidden');
     }
 
     function openLegalModal(type) {
@@ -882,7 +912,7 @@
       const act = activitiesData.find(a => a.id === id);
       if (!act) return;
       openModal(act.title, `
-        <img src="${act.image}" alt="${act.title}" onerror="this.src='https://placehold.co/800x400/EFF6FF/2B3D4F?text=GOODSAN'" class="w-full h-52 object-cover rounded-xl mb-4" />
+        <img loading="lazy" decoding="async" src="${act.image}" alt="${act.title}" class="w-full h-52 object-cover rounded-xl mb-4" />
         <div class="flex flex-wrap items-center gap-2 mb-3">
           <span class="px-2.5 py-1 rounded-full bg-brand-dark text-white text-xs font-semibold">${act.category}</span>
           <span class="px-2.5 py-1 rounded-full bg-brand-soft text-brand-blue text-xs font-semibold">${act.tag}</span>
@@ -895,8 +925,9 @@
       `);
     }
 
-    function shareOnLinkedIn(title) {
-      showToast(`"${title.slice(0, 32)}..." LinkedIn paylaşım bağlantısı kopyalandı.`);
+    function shareOnLinkedIn() {
+      const url = encodeURIComponent(location.href.split('#')[0] + '#aktiviteler');
+      window.open(`https://www.linkedin.com/sharing/share-offsite/?url=${url}`, '_blank', 'noopener,noreferrer');
     }
 
     function toggleMobileMenu() {
@@ -907,6 +938,7 @@
       menu.classList.toggle('hidden', !isHidden);
       ham.classList.toggle('hidden', isHidden);
       close.classList.toggle('hidden', !isHidden);
+      document.getElementById('mobile-menu-btn').setAttribute('aria-expanded', String(isHidden));
       updateHeaderAppearance();
     }
 
@@ -914,12 +946,14 @@
       document.getElementById('mobile-menu').classList.add('hidden');
       document.getElementById('hamburger-icon').classList.remove('hidden');
       document.getElementById('close-icon').classList.add('hidden');
+      document.getElementById('mobile-menu-btn').setAttribute('aria-expanded', 'false');
       updateHeaderAppearance();
     }
 
     function toggleAccordion(btn) {
       const item = btn.closest('.accordion-item');
-      item.classList.toggle('open');
+      const isOpen = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', String(isOpen));
     }
 
     function toggleMarquee() {
@@ -938,7 +972,7 @@
 
     function startActiveCallsTicker() {
       stopActiveCallsTicker();
-      if (currentRoute !== 'anasayfa' || isActiveCallsPaused) return;
+      if (currentRoute !== 'anasayfa' || isActiveCallsPaused || prefersReducedMotion) return;
       activeCallsTimer = setInterval(() => {
         if (!isActiveCallsPaused && !isActiveCallsHovered && currentRoute === 'anasayfa') {
           selectActiveCall((activeCallIndex + 1) % activeCalls.length, false);
@@ -991,7 +1025,7 @@
 
       if (actionsBox) {
         actionsBox.innerHTML = `
-          <button type="button" onclick="goToContactWithService('${call.shortTitle}')"
+          <button type="button" onclick="navigateTo('iletisim')"
                   class="px-5 py-2.5 rounded-xl bg-brand-blue hover:bg-brand-blueHover text-white text-xs sm:text-sm font-semibold shadow-sm transition-colors whitespace-nowrap">
             Ön analiz iste
           </button>
@@ -1005,10 +1039,6 @@
       if (resetTimer && !isActiveCallsPaused) {
         startActiveCallsTicker();
       }
-    }
-
-    function goToContactWithService(serviceLabel) {
-      navigateTo('iletisim');
     }
 
     /* -----------------------------------------------------------
@@ -1030,8 +1060,7 @@
           <section class="relative min-h-screen w-full flex flex-col justify-end overflow-hidden bg-slate-950">
             <!-- Arka Plan Stok Görsel: Uzaktan Görünen Toplantı Masası ve Ekip -->
             <img
-              src="https://images.pexels.com/photos/3183150/pexels-photo-3183150.jpeg?auto=compress&cs=tinysrgb&w=2200"
-              onerror="this.onerror=null; this.src='https://images.pexels.com/photos/1181370/pexels-photo-1181370.jpeg?auto=compress&cs=tinysrgb&w=2200';"
+              src="assets/img/pexels-3183150.jpg"
               alt="Geniş açıdan toplantı masasında çalışan ekip"
               class="absolute inset-0 w-full h-full object-cover object-center"
             />
@@ -1132,7 +1161,7 @@
 
                     <!-- Sağ: Ön Analiz İste & Detaylar -->
                     <div id="active-call-actions" class="flex items-center gap-4 shrink-0">
-                      <button type="button" onclick="goToContactWithService('${firstCall.shortTitle}')"
+                      <button type="button" onclick="navigateTo('iletisim')"
                               class="px-5 py-2.5 rounded-xl bg-brand-blue hover:bg-brand-blueHover text-white text-xs sm:text-sm font-semibold shadow-sm transition-colors whitespace-nowrap">
                         Ön analiz iste
                       </button>
@@ -1274,7 +1303,7 @@
               <div class="grid grid-cols-1 md:grid-cols-3 gap-6 reveal">
                 <!-- Kart 1 -->
                 <div class="bg-white rounded-2xl border border-brand-border overflow-hidden shadow-card hover:shadow-card-hover hover:-translate-y-1 transition-all duration-300 flex flex-col">
-                  <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=800&q=80" alt="Yazılım ve teknokent firmaları" onerror="this.src='https://placehold.co/800x400/EFF6FF/2B3D4F?text=Yazilim+ve+Teknokent'" class="w-full h-44 object-cover" />
+                  <img loading="lazy" decoding="async" src="assets/img/unsplash-1522071820081-009f0129c71c.jpg" alt="Yazılım ve teknokent firmaları" class="w-full h-44 object-cover" />
                   <div class="p-6 flex-1 flex flex-col">
                     <h3 class="text-lg font-bold text-brand-dark mb-2">Yazılım ve teknokent firmaları</h3>
                     <p class="text-sm text-brand-muted leading-relaxed mb-5">Yeni ürün, yazılım ve teknoloji geliştirme projeleri; uluslararası ortaklı Ar-Ge ve dijital dönüşüm.</p>
@@ -1291,7 +1320,7 @@
 
                 <!-- Kart 2 -->
                 <div class="bg-white rounded-2xl border border-brand-border overflow-hidden shadow-card hover:shadow-card-hover hover:-translate-y-1 transition-all duration-300 flex flex-col">
-                  <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=800&q=80" alt="Sanayi kuruluşları ve üreticiler" onerror="this.src='https://placehold.co/800x400/EFF6FF/2B3D4F?text=Sanayi+ve+Uretim'" class="w-full h-44 object-cover" />
+                  <img loading="lazy" decoding="async" src="assets/img/unsplash-1581091226825-a6a2a5aee158.jpg" alt="Sanayi kuruluşları ve üreticiler" class="w-full h-44 object-cover" />
                   <div class="p-6 flex-1 flex flex-col">
                     <h3 class="text-lg font-bold text-brand-dark mb-2">Sanayi kuruluşları ve üreticiler</h3>
                     <p class="text-sm text-brand-muted leading-relaxed mb-5">Ürün ve süreç geliştirme, makine-teçhizat yatırımı, yeşil dönüşüm ve ihracat projeleri.</p>
@@ -1309,7 +1338,7 @@
 
                 <!-- Kart 3 -->
                 <div class="bg-white rounded-2xl border border-brand-border overflow-hidden shadow-card hover:shadow-card-hover hover:-translate-y-1 transition-all duration-300 flex flex-col">
-                  <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=800&q=80" alt="Teknokentler ve Ar-Ge merkezleri" onerror="this.src='https://placehold.co/800x400/EFF6FF/2B3D4F?text=Ar-Ge+Merkezleri'" class="w-full h-44 object-cover" />
+                  <img loading="lazy" decoding="async" src="assets/img/unsplash-1486406146926-c627a92ad1ab.jpg" alt="Teknokentler ve Ar-Ge merkezleri" class="w-full h-44 object-cover" />
                   <div class="p-6 flex-1 flex flex-col">
                     <h3 class="text-lg font-bold text-brand-dark mb-2">Teknokentler ve Ar-Ge merkezleri</h3>
                     <p class="text-sm text-brand-muted leading-relaxed mb-5">Ar-Ge ve Tasarım Merkezi kuruluşu ve belgelendirme, teknokent avantajları ve kurumsal kapasite.</p>
@@ -1342,11 +1371,10 @@
 
               <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 reveal">
                 ${servicesData.map(s => `
-                  <div onclick="navigateTo('hizmet-detay', null, '${s.slug}')"
+                  <div role="link" tabindex="0" onclick="navigateTo('hizmet-detay', null, '${s.slug}')"
                        class="group relative cursor-pointer rounded-2xl overflow-hidden min-h-[320px] sm:min-h-[340px] p-4 sm:p-5 flex flex-col justify-between shadow-card hover:shadow-card-hover hover:-translate-y-1 transition-all duration-300 border border-slate-200/80 ${s.num === '07' ? 'md:col-span-2 lg:col-span-3 lg:min-h-[260px]' : ''}">
                     <!-- Renkli Stok Arka Plan Görseli -->
-                    <img src="${s.image}" alt="${s.name}"
-                         onerror="this.onerror=null; this.src='https://images.pexels.com/photos/373543/pexels-photo-373543.jpeg?auto=compress&cs=tinysrgb&w=1000';"
+                    <img loading="lazy" decoding="async" src="${s.image}" alt="${s.name}"
                          class="absolute inset-0 w-full h-full object-cover object-center transition-transform duration-700 ease-out group-hover:scale-105" />
                     <!-- Hafif Atmosferik Renk Derinliği -->
                     <div class="absolute inset-0 bg-gradient-to-t from-slate-950/60 via-slate-900/15 to-slate-950/20"></div>
@@ -1440,8 +1468,8 @@
 
               <div class="grid grid-cols-1 md:grid-cols-3 gap-6 reveal">
                 ${activitiesData.slice(0, 3).map(act => `
-                  <article onclick="openActivityModal('${act.id}')" class="group cursor-pointer bg-white rounded-2xl border border-brand-border overflow-hidden shadow-card hover:shadow-card-hover hover:-translate-y-1 transition-all flex flex-col">
-                    <img src="${act.image}" alt="${act.title}" onerror="this.src='https://placehold.co/800x400/EFF6FF/2B3D4F?text=GOODSAN'" class="w-full h-44 object-cover" />
+                  <article role="link" tabindex="0" onclick="openActivityModal('${act.id}')" class="group cursor-pointer bg-white rounded-2xl border border-brand-border overflow-hidden shadow-card hover:shadow-card-hover hover:-translate-y-1 transition-all flex flex-col">
+                    <img loading="lazy" decoding="async" src="${act.image}" alt="${act.title}" class="w-full h-44 object-cover" />
                     <div class="p-5 flex-1 flex flex-col">
                       <div class="flex items-center gap-2 mb-3">
                         <span class="px-2.5 py-0.5 rounded-full bg-brand-dark text-white text-[11px] font-semibold">${act.category}</span>
@@ -1599,7 +1627,7 @@
               <h1 class="text-3xl sm:text-4xl font-extrabold text-brand-dark mt-2">${s.name} Destekleri</h1>
               <p class="text-brand-muted mt-4 max-w-3xl leading-relaxed">${s.fullDesc}</p>
               <div class="mt-7">
-                <button type="button" onclick="goToContactWithService('${s.name}')"
+                <button type="button" onclick="navigateTo('iletisim')"
                         class="px-6 py-3 rounded-xl bg-brand-blue hover:bg-brand-blueHover text-white text-sm font-semibold shadow-sm">
                   Ücretsiz Ön Analiz
                 </button>
@@ -1671,7 +1699,7 @@
                         </div>
                         <div class="flex items-center justify-between md:justify-end gap-4 shrink-0 pl-20 md:pl-0">
                           <span class="px-3 py-1 rounded-full bg-slate-100 text-brand-slate text-xs font-semibold">${p.rate}</span>
-                          <button type="button" onclick="goToContactWithService('${s.name} - ${p.code}')"
+                          <button type="button" onclick="navigateTo('iletisim')"
                                   class="text-xs font-semibold text-brand-blue hover:underline whitespace-nowrap">
                             Uygunluğu sorgula &rarr;
                           </button>
@@ -1770,9 +1798,8 @@
               <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
                 <div class="lg:col-span-4">
                   <div class="rounded-2xl overflow-hidden border border-brand-border shadow-dropdown bg-brand-bg">
-                    <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=800&q=80"
+                    <img loading="lazy" decoding="async" src="assets/img/unsplash-1573496359142-b8d87734a5a2.jpg"
                          alt="Sara Gemalmaz, PMP®"
-                         onerror="this.src='https://placehold.co/600x700/EFF6FF/2B3D4F?text=Sara+Gemalmaz'"
                          class="w-full h-[380px] object-cover object-top" />
                   </div>
                 </div>
@@ -1889,7 +1916,7 @@
               <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
                 ${filtered.map(act => `
                   <article class="bg-white rounded-2xl border border-brand-border overflow-hidden shadow-card hover:shadow-card-hover transition-all flex flex-col">
-                    <img src="${act.image}" alt="${act.title}" onerror="this.src='https://placehold.co/800x400/EFF6FF/2B3D4F?text=GOODSAN'" class="w-full h-44 object-cover cursor-pointer" onclick="openActivityModal('${act.id}')" />
+                    <img loading="lazy" decoding="async" src="${act.image}" alt="${act.title}" class="w-full h-44 object-cover cursor-pointer" onclick="openActivityModal('${act.id}')" />
                     <div class="p-6 flex-1 flex flex-col">
                       <div class="flex items-center gap-2 mb-3">
                         <span class="px-2.5 py-0.5 rounded-full bg-brand-dark text-white text-[11px] font-semibold">${act.category}</span>
@@ -1900,7 +1927,7 @@
                       <div class="text-xs text-brand-muted pb-4 border-b border-brand-border/70">${act.date} • ${act.meta}</div>
                       <div class="pt-4 flex items-center justify-between text-xs font-semibold">
                         <button type="button" onclick="openActivityModal('${act.id}')" class="text-brand-blue hover:underline">${act.actionLabel} &rarr;</button>
-                        <button type="button" onclick="shareOnLinkedIn('${act.title.replace(/'/g, '')}')" class="text-brand-muted hover:text-brand-dark">LinkedIn'de paylaş</button>
+                        <button type="button" onclick="shareOnLinkedIn()" class="text-brand-muted hover:text-brand-dark">LinkedIn'de paylaş</button>
                       </div>
                     </div>
                   </article>
@@ -2003,7 +2030,7 @@
     function renderAccordionItem(q, a) {
       return `
         <div class="accordion-item bg-white rounded-xl border border-brand-border overflow-hidden">
-          <button type="button" onclick="toggleAccordion(this)" class="w-full px-5 py-4 text-left flex items-center justify-between gap-4 font-semibold text-sm text-brand-dark hover:bg-brand-bg/50 transition-colors">
+          <button type="button" onclick="toggleAccordion(this)" aria-expanded="false" class="w-full px-5 py-4 text-left flex items-center justify-between gap-4 font-semibold text-sm text-brand-dark hover:bg-brand-bg/50 transition-colors">
             <span>${q}</span>
             <svg class="accordion-chevron w-4 h-4 text-brand-muted shrink-0 transition-transform duration-200" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
               <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
@@ -2043,7 +2070,7 @@
     let lenisInstance = null;
 
     function initSmoothScroll() {
-      if (typeof Lenis !== 'undefined') {
+      if (typeof Lenis !== 'undefined' && !prefersReducedMotion) {
         lenisInstance = new Lenis({
           duration: 1.35,
           easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
@@ -2061,9 +2088,47 @@
       }
     }
 
-    function navigateTo(route, anchorId = null, serviceSlug = null) {
+    const ROUTES = ['anasayfa', 'hizmetlerimiz', 'hizmet-detay', 'hakkimizda', 'aktiviteler', 'iletisim'];
+    const ROUTE_TITLES = {
+      anasayfa: 'GOODSAN | Ar-Ge, Hibe ve Teşvik Danışmanlığı',
+      hizmetlerimiz: 'Hizmetlerimiz | GOODSAN',
+      hakkimizda: 'Hakkımızda | GOODSAN',
+      aktiviteler: 'Aktiviteler | GOODSAN',
+      iletisim: 'İletişim | GOODSAN',
+    };
+
+    function routeToHash(route, slug) {
+      if (route === 'anasayfa') return '';
+      if (route === 'hizmet-detay') return '#hizmet/' + slug;
+      return '#' + route;
+    }
+
+    function parseHash(hash) {
+      const h = decodeURIComponent((hash || '').replace(/^#\/?/, ''));
+      const m = h.match(/^hizmet[\/-](.+)$/);
+      if (m && servicesData.some(s => s.slug === m[1])) return { route: 'hizmet-detay', slug: m[1] };
+      if (ROUTES.includes(h) && h !== 'hizmet-detay') return { route: h };
+      return { route: 'anasayfa' };
+    }
+
+    function updateDocumentTitle() {
+      if (currentRoute === 'hizmet-detay') {
+        const svc = servicesData.find(s => s.slug === currentServiceSlug);
+        document.title = (svc ? svc.name : 'Hizmet Detayı') + ' | GOODSAN';
+      } else {
+        document.title = ROUTE_TITLES[currentRoute] || ROUTE_TITLES.anasayfa;
+      }
+    }
+
+    function navigateTo(route, anchorId = null, serviceSlug = null, options = {}) {
       currentRoute = route;
       if (serviceSlug) currentServiceSlug = serviceSlug;
+      if (options.push !== false) {
+        const hash = routeToHash(currentRoute, currentServiceSlug);
+        if ((location.hash || '') !== hash) {
+          history.pushState(null, '', hash || location.pathname + location.search);
+        }
+      }
       renderCurrentRoute();
 
       if (anchorId) {
@@ -2214,6 +2279,7 @@
         else root.innerHTML = renderHomePage();
       }
 
+      updateDocumentTitle();
       updateHeaderAppearance();
       initScrollReveal();
       if (currentRoute === 'anasayfa') startActiveCallsTicker();
@@ -2229,7 +2295,7 @@
 
       // Masaüstü Dropdown, Mobil Menü ve Footer Hizmet Linklerini Doldur
       document.getElementById('desktop-services-dropdown').innerHTML = servicesData.map(s => `
-        <a href="#hizmet-${s.slug}" onclick="navigateTo('hizmet-detay', null, '${s.slug}'); return false;"
+        <a href="#hizmet/${s.slug}" onclick="navigateTo('hizmet-detay', null, '${s.slug}'); return false;"
            class="flex items-center gap-2.5 px-3.5 py-2 rounded-xl text-sm text-brand-slate hover:text-brand-blue hover:bg-brand-bg transition-colors">
           <span class="text-[11px] font-bold text-brand-blue/70">${s.num}</span>
           <span>${s.name}</span>
@@ -2237,7 +2303,7 @@
       `).join('');
 
       document.getElementById('mobile-services-links').innerHTML = servicesData.map(s => `
-        <a href="#hizmet-${s.slug}" onclick="navigateTo('hizmet-detay', null, '${s.slug}'); closeMobileMenu(); return false;"
+        <a href="#hizmet/${s.slug}" onclick="navigateTo('hizmet-detay', null, '${s.slug}'); closeMobileMenu(); return false;"
            class="block px-3 py-2 rounded-lg text-sm text-brand-slate hover:text-brand-blue hover:bg-brand-bg">
           ${s.num}. ${s.name}
         </a>
@@ -2245,7 +2311,7 @@
 
       document.getElementById('footer-services-list').innerHTML = servicesData.map(s => `
         <li>
-          <a href="#hizmet-${s.slug}" onclick="navigateTo('hizmet-detay', null, '${s.slug}'); return false;" class="hover:text-white transition-colors">
+          <a href="#hizmet/${s.slug}" onclick="navigateTo('hizmet-detay', null, '${s.slug}'); return false;" class="hover:text-white transition-colors">
             ${s.name}
           </a>
         </li>
@@ -2256,6 +2322,28 @@
         if (e.target.id === 'global-modal') closeModal();
       });
 
+      // Tarayıcı geri/ileri tuşları ve paylaşılan bağlantılar
+      window.addEventListener('popstate', () => {
+        const r = parseHash(location.hash);
+        closeModal();
+        closeMobileMenu();
+        navigateTo(r.route, null, r.slug, { push: false });
+      });
+
+      // Klavye: Escape ile kapat, kart bağlantılarını Enter/Boşluk ile aç
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') {
+          if (isModalOpen()) closeModal();
+          else closeMobileMenu();
+        } else if ((e.key === 'Enter' || e.key === ' ') && e.target.matches('[role="link"][onclick]')) {
+          e.preventDefault();
+          e.target.click();
+        }
+      });
+
+      const initial = parseHash(location.hash);
+      currentRoute = initial.route;
+      if (initial.slug) currentServiceSlug = initial.slug;
       renderCurrentRoute();
     }
 
