@@ -21,16 +21,16 @@ const pages = [
   { path: 'iletisim/', title: 'İletişim | GOODSAN', description: 'GOODSAN Ar-Ge Danışmanlık ile telefon, WhatsApp veya e-posta üzerinden iletişime geçin. Ankara, Söğütözü.' },
 ];
 
-// Service detail pages: read slug / name / shortDesc from servicesData in the template.
-const servicesBlock = template.slice(template.indexOf('const servicesData = ['));
-const serviceRe = /slug: '([^']+)',[\s\S]*?name: '((?:[^'\\]|\\.)+)',[\s\S]*?shortDesc: '((?:[^'\\]|\\.)+)'/g;
-const servicesEnd = servicesBlock.indexOf('\n    ];');
-for (const m of servicesBlock.slice(0, servicesEnd).matchAll(serviceRe)) {
-  const unescape = (t) => t.replace(/\\'/g, "'");
+// Service detail pages: evaluate the servicesData array literal from the template.
+const vm = require('vm');
+const start = template.indexOf('const servicesData = [');
+const end = template.indexOf('\n    ];', start) + '\n    ]'.length;
+const servicesData = vm.runInNewContext(template.slice(start + 'const servicesData = '.length, end));
+for (const s of servicesData) {
   pages.push({
-    path: `hizmet/${m[1]}/`,
-    title: `${unescape(m[2])} | GOODSAN`,
-    description: unescape(m[3]),
+    path: `hizmet/${s.slug}/`,
+    title: `${s.title || s.name} | GOODSAN`,
+    description: s.shortDesc,
   });
 }
 
@@ -52,6 +52,20 @@ for (const page of pages) {
   fs.writeFileSync(
     path.join(outDir, 'index.html'),
     render({ base, title: page.title, description: page.description, canonical: SITE_URL + page.path })
+  );
+}
+
+// Old service addresses: serve the new page there too (the app then switches the address bar
+// to the new address; the canonical link points search engines to it).
+const LEGACY_SERVICE_SLUGS = { 'yatirim-bolgesel': 'yatirim-tesvik' };
+for (const [oldSlug, newSlug] of Object.entries(LEGACY_SERVICE_SLUGS)) {
+  const target = pages.find((p) => p.path === `hizmet/${newSlug}/`);
+  if (!target) continue;
+  const outDir = path.join(ROOT, 'hizmet', oldSlug);
+  fs.mkdirSync(outDir, { recursive: true });
+  fs.writeFileSync(
+    path.join(outDir, 'index.html'),
+    render({ base: '../../', title: target.title, description: target.description, canonical: SITE_URL + target.path })
   );
 }
 

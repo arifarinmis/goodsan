@@ -5,8 +5,8 @@
   <!-- Sayfanın site köküne göre konumu (build betiği doldurur) -->
   <base href="../../" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>İhracat | GOODSAN</title>
-  <meta name="description" content="Ticaret Bakanlığı ihracat destekleri ve Turquality markalaşma programı." />
+  <title>İhracat Destekleri | GOODSAN</title>
+  <meta name="description" content="Ticaret Bakanlığı mal, hizmet ve e-ihracat destekleri ile TURQUALITY® / Marka Destek Programı." />
 
   <meta name="theme-color" content="#2B3D4F" />
   <link rel="canonical" href="https://arifarinmis.github.io/goodsan/hizmet/ihracat/" />
@@ -17,8 +17,8 @@
   <meta property="og:type" content="website" />
   <meta property="og:locale" content="tr_TR" />
   <meta property="og:site_name" content="GOODSAN Ar-Ge Danışmanlık" />
-  <meta property="og:title" content="İhracat | GOODSAN" />
-  <meta property="og:description" content="Ticaret Bakanlığı ihracat destekleri ve Turquality markalaşma programı." />
+  <meta property="og:title" content="İhracat Destekleri | GOODSAN" />
+  <meta property="og:description" content="Ticaret Bakanlığı mal, hizmet ve e-ihracat destekleri ile TURQUALITY® / Marka Destek Programı." />
   <meta property="og:url" content="https://arifarinmis.github.io/goodsan/hizmet/ihracat/" />
   <meta property="og:image" content="https://arifarinmis.github.io/goodsan/assets/img/pexels-3183150.jpg" />
   <meta name="twitter:card" content="summary_large_image" />
@@ -212,14 +212,14 @@
                 <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
               </svg>
             </button>
-            <div class="nav-dropdown absolute left-0 top-full pt-2 w-80 z-50">
+            <div class="nav-dropdown absolute left-0 top-full pt-2 w-[36rem] z-50">
               <div class="bg-white rounded-2xl shadow-dropdown border border-brand-border p-2.5">
                 <a href="hizmetlerimiz/" onclick="navigateTo('hizmetlerimiz'); return false;"
                    class="flex items-center justify-between px-3.5 py-2.5 rounded-xl bg-brand-bg hover:bg-brand-soft text-xs font-semibold text-brand-slate hover:text-brand-blue transition-colors mb-1.5">
-                  <span>Tüm Hizmetlerimiz (7 Alan)</span>
+                  <span>Tüm Hizmetlerimiz (13 Alan)</span>
                   <span>&rarr;</span>
                 </a>
-                <div class="space-y-0.5" id="desktop-services-dropdown"></div>
+                <div class="grid grid-cols-2 gap-0.5" id="desktop-services-dropdown"></div>
               </div>
             </div>
           </div>
@@ -509,208 +509,1331 @@
     ------------------------------------------------------------ */
     const servicesData = [
       {
-        slug: 'tubitak',
-        num: '01',
-        name: 'TÜBİTAK',
-        image: 'assets/img/pexels-2280571.jpg',
-        accent: 'bg-blue-600/90 text-white',
-        shortDesc: 'TEYDEB, yeşil dönüşüm ve ARDEB programlarıyla Ar-Ge ve yenilik projeleri.',
-        fullDesc: 'Yeni ürün, süreç ve teknoloji geliştiren sanayi kuruluşları, KOBİ\'ler ve girişimler için TEYDEB Ar-Ge destekleri; sanayide yeşil dönüşüm çağrıları ve ARDEB araştırma programları. Doğru programı seçmekten proje yazımına, raporlamadan sonuçlandırmaya kadar süreci birlikte yürütüyoruz.',
-        tags: ['TEYDEB 1501-1707', 'Yeşil Dönüşüm 1831-1833', 'ARDEB 1005'],
-        benefits: { rate: '%60 – %75', limit: 'Proje Bazlı (Üst Limitsiz / Çağrı Bazlı)', duration: '12 – 36 Ay', who: 'KOBİ, Büyük Ölçekli, Girişim', period: 'Sürekli / Çağrı Bazlı' },
-        criteria: [
-          'Türkiye\'de yerleşik sermaye şirketi (A.Ş. veya Ltd. Şti.) olmak',
-          'Yeni ürün, süreç geliştirme veya mevcut üründe teknolojik iyileştirme hedeflemek',
-          'Proje ekibinde Ar-Ge ve mühendislik yetkinliğine sahip personel bulundurmak',
-          'Proje bütçesini ve nakit akışını karşılayabilecek mali yapıya sahip olmak'
+        "slug": "tubitak",
+        "num": "01",
+        "name": "TÜBİTAK",
+        "title": "TÜBİTAK Destekleri",
+        "image": "assets/img/pexels-2280571.jpg",
+        "accent": "bg-blue-600/90 text-white",
+        "shortDesc": "TEYDEB Ar-Ge, yeşil dönüşüm ve ARDEB 1005 programlarıyla proje bazlı hibe destekleri.",
+        "fullDesc": "TÜBİTAK TEYDEB, Türkiye'de yerleşik sermaye şirketlerinin yeni ürün, süreç ve teknoloji geliştirme projelerini hibe ve geri ödemeli desteklerle finanse eder; Dünya Bankası destekli Türkiye Yeşil Sanayi Projesi kapsamında 1831-1832-1833 yeşil dönüşüm çağrıları da TEYDEB üzerinden yürütülür. GOODSAN, firmanın ölçeğine ve proje sayısına uygun programın seçilmesi, kuruluş bazlı ön kayıt, PRODİS başvurusu, panel/hakem sürecine hazırlık ve dönemsel raporlamada destek verir.",
+        "tags": [
+          "TEYDEB 1501 / 1507 / 1505",
+          "Yeşil Dönüşüm 1831–1833",
+          "ARDEB 1005"
         ],
-        programGroups: [
+        "benefits": {
+          "rate": "%60 – %75 hibe (1832: %70–%90)",
+          "limit": "1501: proje başı 20 M TL katkı",
+          "duration": "6 – 36 Ay (programa göre)",
+          "who": "KOBİ ve Büyük Ölçekli (programa göre)",
+          "period": "Yılda 2 çağrı / sürekli (1505)"
+        },
+        "criteria": [
+          "Türkiye'de yerleşik sermaye şirketi (A.Ş./Ltd. Şti.) olmak; şahıs şirketi, dernek, vakıf başvuramaz",
+          "1501 ve 1507 için KOBİ ölçeğinde olmak; büyük ölçekli firmalar 1505, 1511, 1707, 1711, 1832 ve 1515 yoluyla desteklenir",
+          "Projede özgün Ar-Ge/yenilik içeriği ve konuyla ilgili en az lisans mezunu proje ekibi bulunması",
+          "Çağrılı programlarda TEYDEB kuruluş bazlı ön kaydının çağrı takvimine uygun tamamlanması"
+        ],
+        "programGroups": [
           {
-            groupName: 'TEYDEB Programları',
-            items: [
-              { code: '1501', name: 'Sanayi Ar-Ge Projeleri Destek Programı', desc: 'Sanayi kuruluşlarının yeni ürün, süreç ve teknoloji geliştirme projeleri.', rate: '%75 Hibe' },
-              { code: '1505', name: 'Üniversite-Sanayi İş Birliği Destek Programı', desc: 'Üniversite ve araştırma kurumlarıyla ortak yürütülen sanayi Ar-Ge projeleri.', rate: '%75 Hibe' },
-              { code: '1507', name: 'KOBİ Başlangıç Ar-Ge Projeleri Destek Programı', desc: 'KOBİ\'lerin ilk Ar-Ge projeleri için başlangıç desteği.', rate: '%75 Hibe' },
-              { code: '1511', name: 'TEKNOHAMLE (Teknoloji Odaklı Sanayi Hamlesi)', desc: 'Öncelikli teknoloji alanlarında Teknoloji Odaklı Sanayi Hamlesi çağrıları.', rate: '%60-%75' },
-              { code: '1515', name: 'Öncül Ar-Ge Laboratuvarları Destekleme Programı', desc: 'Öncül Ar-Ge laboratuvarlarının kurulması ve geliştirilmesi.', rate: '%75 Hibe' },
-              { code: '1602', name: 'Patent Destek Programı', desc: 'Yurt içi ve yurt dışı patent başvuru süreçleri.', rate: 'Çağrı Bazlı' },
-              { code: '1707', name: 'Siparişe Dayalı Ar-Ge Projeleri İçin KOBİ Desteği', desc: 'Müşteri siparişine dayalı KOBİ Ar-Ge projeleri.', rate: '%75 Hibe' }
+            "groupName": "TEYDEB Ulusal Ar-Ge Programları",
+            "items": [
+              {
+                "code": "1501",
+                "name": "TÜBİTAK Sanayi Ar-Ge Projeleri Destekleme Programı",
+                "desc": "Yalnızca KOBİ ölçeğindeki sermaye şirketlerinin Ar-Ge projeleri; yılda iki çağrı, en fazla 24 ay (gerekçeyle 36 ay).",
+                "rate": "İlk 5 proje %75, sonrası %60; maks. 20 M TL"
+              },
+              {
+                "code": "1507",
+                "name": "TÜBİTAK KOBİ Ar-Ge Başlangıç Destek Programı",
+                "desc": "KOBİ'lerin başlangıç ölçekli Ar-Ge projeleri; yılda iki çağrı, proje süresi en fazla 18 ay.",
+                "rate": "%75 hibe; bütçe maks. 3,5 M TL"
+              },
+              {
+                "code": "1505",
+                "name": "Üniversite-Sanayi İşbirliği Destek Programı",
+                "desc": "Müşteri firmanın, üniversite veya kamu araştırma merkezine yürüttüğü Ar-Ge projesi; sürekli başvuru, en fazla 24 ay.",
+                "rate": "KOBİ %75, Büyük %60"
+              },
+              {
+                "code": "1511",
+                "name": "Öncelikli Alanlar Ar-Ge P.D.P. (Teknoloji Odaklı Sanayi Hamlesi)",
+                "desc": "Sanayi ve Teknoloji Bakanlığı'nın öncelikli ürün çağrıları (hamle.gov.tr) kapsamında ön ve nihai başvuru aşamalı projeler.",
+                "rate": "KOBİ %75 (maks. 20 M TL); Büyük çağrıya göre (maks. 40 M TL)"
+              },
+              {
+                "code": "1707",
+                "name": "Siparişe Dayalı Ar-Ge Projeleri için KOBİ Destekleme Çağrısı",
+                "desc": "Müşteri firmanın (KOBİ/büyük) siparişiyle KOBİ tedarikçinin yürüttüğü Ar-Ge; bütçe maks. 10 M TL, süre maks. 24 ay, 2026'da üç dönem.",
+                "rate": "Müşteri ≥%40 öder, TÜBİTAK %40 hibe"
+              },
+              {
+                "code": "1711",
+                "name": "Yapay Zekâ Ekosistem Çağrısı",
+                "desc": "Müşteri firma, KOBİ teknoloji sağlayıcı ve üniversite/kamu araştırma merkezinden oluşan konsorsiyumla yapay zekâ projeleri; yılda bir çağrı.",
+                "rate": "%60–%70; bütçe maks. 10 M TL"
+              },
+              {
+                "code": "1515",
+                "name": "Öncül Ar-Ge Laboratuvarları Destekleme Programı",
+                "desc": "Son 3 yıldan birinde en az 15 M TL (2022 bazlı, TÜFE ile güncellenen) Ar-Ge harcaması olan kuruluşların Türkiye'de Ar-Ge laboratuvarı kurması; sürekli başvuru, 5 yıl.",
+                "rate": "Personel %75; yıllık maks. 25 M TL"
+              },
+              {
+                "code": "1602",
+                "name": "TÜBİTAK Patent Destek Programı",
+                "desc": "Uluslararası patent başvurusu (PCT), inceleme raporu ve EPO/USPTO/JPO/KIPO/CNIPA tescil ödülü; ulusal başvuru destekleri 2019'dan beri kapalı.",
+                "rate": "Sabit tutarlı hibe/ödül; sürekli"
+              }
             ]
           },
           {
-            groupName: 'Yeşil Dönüşüm Çağrıları',
-            items: [
-              { code: '1831', name: 'Yeşil İnovasyon Teknoloji Mentörlük Çağrısı', desc: 'Yeşil inovasyon ve teknoloji projeleri için mentörlük çağrısı.', rate: '%90 Hibe' },
-              { code: '1832', name: 'Sanayide Yeşil Dönüşüm Programı', desc: 'Sanayi kuruluşlarının yeşil dönüşüm ve enerji verimliliği Ar-Ge projeleri.', rate: '%70-%80' },
-              { code: '1833', name: 'SAYEM Yeşil Dönüşüm Çağrısı', desc: 'Sanayi Ar-Ge ve yenilik merkezleri (SAYEM) kapsamında yeşil dönüşüm çağrısı.', rate: 'Konsorsiyum' }
+            "groupName": "Yeşil Dönüşüm Çağrıları (Türkiye Yeşil Sanayi Projesi – Dünya Bankası)",
+            "items": [
+              {
+                "code": "1831",
+                "name": "Yeşil İnovasyon Teknoloji Mentörlük Çağrısı",
+                "desc": "KOBİ'lere çözüm ortakları üzerinden yeşil teknoloji danışmanlığı, mevcut durum analizi ve yol haritası; 3–6 ay.",
+                "rate": "%90 hibe; bütçe maks. 310.000 TL"
+              },
+              {
+                "code": "1832",
+                "name": "Sanayide Yeşil Dönüşüm Çağrısı",
+                "desc": "KOBİ ve büyük firmaların yeşil dönüşüm Ar-Ge/yenilik projeleri; en fazla 24 ay, 2026-3 çağrısı 04.01.2027'de kapanıyor.",
+                "rate": "Geri ödemeli %70–%90; KOBİ'de %60'ı hibeye döner"
+              },
+              {
+                "code": "1833",
+                "name": "SAYEM Yeşil Dönüşüm Çağrısı",
+                "desc": "Büyük/orta ölçekli yürütücü ile en az 3 ortaklı (maks. 10) platformların yeşil ürünleştirme programları.",
+                "rate": "Üst limit KOBİ 28 M TL, Büyük 70 M TL"
+              }
             ]
           },
           {
-            groupName: 'ARDEB Programları',
-            items: [
-              { code: '1005', name: 'Ulusal Yeni Fikirler ve Ürünler Araştırma Destek Programı', desc: 'Yeni fikir ve ürünlere yönelik uygulamalı araştırma projeleri (ARDEB).', rate: '%100 Destek' }
+            "groupName": "ARDEB (Akademik) Programı",
+            "items": [
+              {
+                "code": "1005",
+                "name": "Ulusal Yeni Fikirler ve Ürünler Araştırma Destek Programı",
+                "desc": "Akademik nitelikli yenilikçi araştırma projeleri; Ar-Ge personeli olan özel kuruluşlarda da yürütülebilir, en fazla 18 ay, sürekli başvuru.",
+                "rate": "Bütçe üst limiti 1,2 M TL (01.02.2026)"
+              }
             ]
+          }
+        ],
+        "sources": [
+          {
+            "label": "TÜBİTAK – Sanayi Ulusal Destek Programları listesi",
+            "url": "https://tubitak.gov.tr/tr/destekler/sanayi/ulusal-destek-programlari"
+          },
+          {
+            "label": "TÜBİTAK 1501 program sayfası ve 2026/2 çağrı metni (13.07.2026)",
+            "url": "https://tubitak.gov.tr/tr/destekler/sanayi/ulusal-destek-programlari/1501-tubitak-sanayi-ar-ge-projeleri-destekleme-programi"
+          },
+          {
+            "label": "TÜBİTAK 1505 Uygulama Esasları (05.03.2026 Başkanlık Olur'u işlenmiş hali)",
+            "url": "https://tubitak.gov.tr/sites/default/files/2026-09/1505_77YK_05.03.2026_907659_baskanlik_oluru_islenmis.pdf"
+          },
+          {
+            "label": "TÜBİTAK 1832 Sanayide Yeşil Dönüşüm 2026-3 Çağrı Duyurusu",
+            "url": "https://tubitak.gov.tr/sites/default/files/2026-11/1832_2026_3_Cagri_Duyurusu.pdf"
+          },
+          {
+            "label": "TÜBİTAK ARDEB 1005 program sayfası",
+            "url": "https://tubitak.gov.tr/tr/destekler/akademik/ulusal-destek-programlari/1005-ulusal-yeni-fikirler-ve-urunler-arastirma-destek-programi"
           }
         ]
       },
       {
-        slug: 'uluslararasi',
-        num: '02',
-        name: 'Uluslararası Programlar',
-        image: 'assets/img/pexels-3183197.jpg',
-        accent: 'bg-indigo-600/90 text-white',
-        shortDesc: '1509, Ufuk Avrupa ve EUREKA-Eurostars ile uluslararası ortaklı Ar-Ge.',
-        fullDesc: 'Yurt dışı ortaklarla yürütülen Ar-Ge projeleri için TÜBİTAK 1509, Ufuk Avrupa (Horizon Europe) ve EUREKA-Eurostars çağrıları; konsorsiyum ortaklık kurgusundan başvuru ve raporlamaya kadar uçtan uca destek.',
-        tags: ['1509', 'Ufuk Avrupa', '1709 EUREKA-Eurostars', '1719 Eureka Network'],
-        benefits: { rate: '%60 – %100', limit: 'Euro Bazlı Uluslararası Fon', duration: '24 – 36 Ay', who: 'KOBİ, Büyük Ölçekli, Araştırma Kurumları', period: 'Çağrı Bazlı' },
-        criteria: [
-          'En az bir yurt dışı proje ortağı ile konsorsiyum kurabilme potansiyeli',
-          'Uluslararası pazarda rekabet gücü yüksek yenilikçi teknoloji geliştirme',
-          'İngilizce proje yazım ve teknik raporlama süreçlerine uyum',
-          'Ticarileşme ve fikri mülkiyet (IPR) stratejisi oluşturabilme'
+        "slug": "kosgeb",
+        "num": "02",
+        "name": "KOSGEB",
+        "title": "KOSGEB Destekleri",
+        "image": "assets/img/pexels-3184418.jpg",
+        "accent": "bg-emerald-600/90 text-white",
+        "shortDesc": "Girişimci, Kapasite Geliştirme, Yeşil Sanayi ve Küresel Rekabetçilik gibi güncel KOSGEB programları.",
+        "fullDesc": "KOSGEB, KOBİ'lere ve girişimcilere 2024/2025'te yenilenen program setiyle çoğunlukla geri ödemeli (faizsiz) ve kısmen hibe nitelikli destekler sunar. Programlar e-Devlet üzerinden KOSGEB sistemine yapılan başvuru, kurul/jüri değerlendirmesi ve dönemsel izleme ile yürür. GOODSAN uygun programın seçimi, iş planı/proje hazırlığı, başvuru, harcama ve ödeme talebi süreçlerinde destek verir.",
+        "tags": [
+          "Girişimci Destek Programı",
+          "Kapasite Geliştirme",
+          "Yeşil Sanayi"
         ],
-        programGroups: [
+        "benefits": {
+          "rate": "%70 – %100 (programa göre)",
+          "limit": "2,25 Mn TL – 75 Mn TL (programa göre)",
+          "duration": "24 ay proje, 36 aya kadar kredi vadesi",
+          "who": "KOBİ'ler ve yeni girişimciler",
+          "period": "Dönemsel başvuru / Çağrı bazlı"
+        },
+        "criteria": [
+          "KOSGEB veri tabanına kayıtlı, aktif ve güncel İşletme Beyanı olan KOBİ olmak",
+          "Programa göre desteklenen sektörde faaliyet (ör. NACE C, 61, 62, 63, 72)",
+          "Programa özgü şartları sağlamak (işletme yaşı, hızlı büyüyen işletme, Teknogirişim Rozeti vb.)",
+          "SGK/vergi borçlarının ödemelerden mahsup edilebileceğini dikkate almak"
+        ],
+        "programGroups": [
           {
-            groupName: 'Uluslararası Ar-Ge Programları',
-            items: [
-              { code: '1509', name: 'TÜBİTAK Uluslararası Sanayi Ar-Ge Projeleri', desc: 'EUREKA, Eurostars ve ikili iş birliği kapsamındaki uluslararası ortaklı Ar-Ge projeleri.', rate: '%60-%75' },
-              { code: 'Horizon', name: 'Ufuk Avrupa (Horizon Europe)', desc: 'Avrupa Birliği\'nin en büyük araştırma ve inovasyon çerçeve programı.', rate: '%70-%100' },
-              { code: '1709', name: 'EUREKA-Eurostars Çağrıları', desc: 'Ar-Ge yapan yenilikçi KOBİ\'lerin pazara yakın uluslararası ortaklı projeleri.', rate: '%75 Hibe' },
-              { code: '1719', name: 'Eureka Network Projeleri', desc: 'Esnek konsorsiyum yapısıyla uluslararası ticarileşme odaklı Ar-Ge projeleri.', rate: '%60-%75' }
+            "groupName": "Girişimcilik",
+            "items": [
+              {
+                "code": "",
+                "name": "Girişimci Destek Programı – İş Kurma Desteği",
+                "desc": "0-1 yaşındaki işletmelere platform gideri (%100) ve şartlı performans desteği (8 brüt asgari ücrete kadar) hibe olarak verilir.",
+                "rate": "Hibe"
+              },
+              {
+                "code": "",
+                "name": "Girişimci Destek Programı – İş Geliştirme Desteği",
+                "desc": "0-3 yaşındaki imalat/BİT/Ar-Ge işletmelerinin personel, makine, yazılım ve hizmet alımı giderleri için 24 aylık destek.",
+                "rate": "%80 geri ödemeli, 2,25 Mn TL (+250 bin TL)"
+              },
+              {
+                "code": "",
+                "name": "İş Geliştirme Faiz/Kâr Payı Desteği",
+                "desc": "Kadın veya genç girişimcilerin 1 Mn TL'ye kadar işletme sermayesi kredisinin faizinin yarısı karşılanır.",
+                "rate": "Faizin %50'si, 36 ay"
+              }
             ]
+          },
+          {
+            "groupName": "Büyüme ve Rekabetçilik",
+            "items": [
+              {
+                "code": "",
+                "name": "Kapasite Geliştirme Destek Programı",
+                "desc": "Hızlı büyüyen KOBİ'lerin ölçek büyütme, dijital dönüşüm ve tedarikçi gelişimi yatırımları için protokollü banka kredisi.",
+                "rate": "1 – 20 Mn TL (savunma/havacılıkta 30 Mn TL)"
+              },
+              {
+                "code": "",
+                "name": "Küresel Rekabetçilik Destek Programı",
+                "desc": "İhracatı ve Ar-Ge harcaması artan, orta-yüksek/yüksek teknolojili hızlı büyüyen KOBİ'ler için banka kredisiyle finansman.",
+                "rate": "30 – 75 Mn TL"
+              },
+              {
+                "code": "",
+                "name": "Yeşil Sanayi Destek Programı",
+                "desc": "Dünya Bankası destekli Türkiye Yeşil Sanayi Projesi kapsamında imalatçı KOBİ'lerin temiz üretim ve döngüsel ekonomi yatırımları.",
+                "rate": "%70 geri ödemeli, 7 Mn TL"
+              },
+              {
+                "code": "",
+                "name": "Stratejik Ürün Destek Programı",
+                "desc": "Teknoloji Odaklı Sanayi Hamlesi kapsamında Bakanlıkça KOSGEB'e yönlendirilen yatırımların personel giderleri.",
+                "rate": "%80 geri ödemeli, 10 Mn TL"
+              },
+              {
+                "code": "",
+                "name": "Yapay Zekâ Kredisi",
+                "desc": "Teknogirişim Rozetli KOBİ'lerin yapay zekâ kullanımı için faizsiz ve komisyonsuz kredi.",
+                "rate": "5 Mn TL'ye kadar, 24 ay"
+              }
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "label": "KOSGEB – Destekler listesi",
+            "url": "https://www.kosgeb.gov.tr/site/tr/genel/destekler/3/destekler"
+          },
+          {
+            "label": "KOSGEB – Girişimci Destek Programı",
+            "url": "https://www.kosgeb.gov.tr/site/tr/genel/destekdetay/1231/girisimci-destek-programi"
+          },
+          {
+            "label": "KOSGEB – Kapasite Geliştirme Destek Programı",
+            "url": "https://www.kosgeb.gov.tr/site/tr/genel/destekdetay/9200/kapasite-gelistirme-destek-programi"
+          },
+          {
+            "label": "KOSGEB – Yeşil Sanayi Destek Programı",
+            "url": "https://www.kosgeb.gov.tr/site/tr/genel/destekdetay/9022/yesil-sanayi-destek-programi"
+          },
+          {
+            "label": "KOSGEB – Başvurusu sona eren destekler",
+            "url": "https://www.kosgeb.gov.tr/site/tr/genel/destekler/6530/yururlukten-kaldirilan-destekler"
           }
         ]
       },
       {
-        slug: 'kosgeb',
-        num: '03',
-        name: 'KOSGEB',
-        image: 'assets/img/pexels-3184418.jpg',
-        accent: 'bg-emerald-600/90 text-white',
-        shortDesc: 'Girişimcilik, yeşil sanayi, teknolojik ürün yatırımı ve stratejik ürün destekleri.',
-        fullDesc: 'KOBİ\'ler ve girişimciler için girişimcilik, yeşil sanayi, teknolojik ürün yatırımı (TEKNOYATIRIM), stratejik ürün ve TEKMER destek programlarında başvuru ve süreç yönetimi.',
-        tags: ['Girişimci', 'Yeşil Sanayi', 'TEKNOYATIRIM', 'Stratejik Ürün', 'TEKMER'],
-        benefits: { rate: '%60 – %80', limit: '20 Milyon TL\'ye Kadar', duration: '12 – 36 Ay', who: 'KOBİ ve Yeni Girişimciler', period: 'Sürekli / Çağrı Bazlı' },
-        criteria: [
-          'KOSGEB veri tabanına kayıtlı ve güncel KOBİ beyannamesine sahip olmak',
-          'İmalat, yazılım veya teknoloji tabanlı NACE kodlarında faaliyet göstermek',
-          'Yatırım, makine-teçhizat veya ticarileşme odaklı somut iş planı sunmak',
-          'SGK ve vergi borcu yapılandırma/temizlik şartlarını sağlamak'
+        "slug": "arge-tasarim-merkezi",
+        "num": "03",
+        "name": "Ar-Ge ve Tasarım Merkezi",
+        "title": "Ar-Ge ve Tasarım Merkezi Destekleri",
+        "image": "assets/img/pexels-3861958.jpg",
+        "accent": "bg-teal-600/90 text-white",
+        "shortDesc": "5746 sayılı Kanun kapsamında Ar-Ge ve Tasarım Merkezi belgelendirme ve süreç yönetimi.",
+        "fullDesc": "5746 sayılı Kanun kapsamında belge alan Ar-Ge ve Tasarım Merkezleri; Ar-Ge/tasarım indirimi, gelir vergisi stopajı teşviki, SGK işveren hissesi desteği, damga ve gümrük vergisi istisnalarından 31/12/2028'e kadar yararlanır. Başvurular Sanayi ve Teknoloji Bakanlığı'na elektronik ortamda yapılır ve Değerlendirme ve Denetim Komisyonu'nca karara bağlanır. GOODSAN fizibilite, başvuru dosyası, komisyon süreci, yıllık faaliyet raporu ve denetim hazırlığında destek verir.",
+        "tags": [
+          "5746 Sayılı Kanun",
+          "Ar-Ge Merkezi",
+          "Tasarım Merkezi"
         ],
-        programGroups: [
+        "benefits": {
+          "rate": "%100 Ar-Ge/tasarım indirimi",
+          "limit": "Stopaj %80–95 (40 asgari ücrete kadar)",
+          "duration": "31/12/2028'e kadar (Kanun süresi)",
+          "who": "15+ Ar-Ge / 10+ tasarım personeli",
+          "period": "Sürekli başvuru"
+        },
+        "criteria": [
+          "Ar-Ge Merkezi: en az 15 TZE Ar-Ge personeli (motorlu kara taşıtı, hava/uzay, askeri araç vb. sektörlerde 30)",
+          "Tasarım Merkezi: en az 10 tam zaman eşdeğer tasarım personeli",
+          "Ayrı birim olarak örgütlenmiş, tek yerleşkede ve personel giriş-çıkış kontrolü olan merkez",
+          "Konusu, süresi, bütçesi ve personel ihtiyacı tanımlı Ar-Ge veya tasarım proje portföyü"
+        ],
+        "programGroups": [
           {
-            groupName: 'KOSGEB Ana Destek Programları',
-            items: [
-              { code: 'Girişimci', name: 'İş Geliştirme Desteği', desc: 'Yeni kurulan girişimlerin makine, yazılım ve personel giderleri için geri ödemeli/hibe destek.', rate: '%80 Destek' },
-              { code: 'Yeşil', name: 'Türkiye Yeşil Sanayi Projesi', desc: 'Sanayi KOBİ\'lerinin güneş enerjisi ve temiz üretim dönüşüm yatırımları.', rate: '%60-%90' },
-              { code: 'TEKNO', name: 'TEKNOYATIRIM — Teknolojik Ürün Yatırım Desteği', desc: 'Ar-Ge sonucu ortaya çıkan teknolojik ürünlerin seri üretim yatırımları.', rate: '%60 Destek' },
-              { code: 'Stratejik', name: 'Stratejik Ürün Destek Programı', desc: 'İthalatı yüksek stratejik ürünlerin yerlileştirilmesine yönelik yatırımlar.', rate: '%60-%70' }
+            "groupName": "5746 Sayılı Kanun Teşvikleri",
+            "items": [
+              {
+                "code": "",
+                "name": "Ar-Ge ve Tasarım İndirimi",
+                "desc": "Ar-Ge/tasarım harcamalarının tamamı kurum kazancından indirilir; kriterleri sağlayan merkezlerde artışın %50'si ilave indirim.",
+                "rate": "%100 (+ artışın %50'si)"
+              },
+              {
+                "code": "",
+                "name": "Gelir Vergisi Stopajı Teşviki",
+                "desc": "Ar-Ge, tasarım ve destek personeli ücretinin 40 brüt asgari ücrete kadar kısmına ait gelir vergisi terkin edilir.",
+                "rate": "Doktora %95, YL %90, diğer %80"
+              },
+              {
+                "code": "",
+                "name": "Sigorta Primi Desteği",
+                "desc": "Ar-Ge, tasarım ve destek personelinin SGK işveren hissesinin yarısı Hazine'ce karşılanır.",
+                "rate": "İşveren hissesinin %50'si"
+              },
+              {
+                "code": "",
+                "name": "Damga Vergisi ve Gümrük İstisnası",
+                "desc": "Ar-Ge/tasarım kâğıtları damga vergisinden, Ar-Ge amaçlı ithal eşya gümrük vergisi ve fonlardan muaftır.",
+                "rate": "İstisna (ücretlerde 40 kat sınırı)"
+              },
+              {
+                "code": "",
+                "name": "Temel Bilimler Mezunu Personel Desteği",
+                "desc": "Desteklenecek programlardan lisans mezunu Ar-Ge personeli için 2 yıl boyunca brüt asgari ücret tutarında destek.",
+                "rate": "Toplam personelin %10'una kadar"
+              }
             ]
+          },
+          {
+            "groupName": "GOODSAN Hizmetleri",
+            "items": [
+              {
+                "code": "",
+                "name": "Merkez Kuruluş ve Belgelendirme",
+                "desc": "Ön fizibilite, başvuru dosyası, eksik tamamlama ve Değerlendirme ve Denetim Komisyonu süreci.",
+                "rate": "Danışmanlık"
+              },
+              {
+                "code": "",
+                "name": "Yıllık Faaliyet Raporu ve Denetim",
+                "desc": "Takvim yılı faaliyet raporunun en geç Mayıs sonuna kadar sunulması ve en az 3 yılda bir yapılan denetime hazırlık.",
+                "rate": "Danışmanlık"
+              }
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "label": "5746 sayılı Kanun (güncel metin)",
+            "url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.5746.pdf"
+          },
+          {
+            "label": "Ar-Ge ve Tasarım Faaliyetlerinin Desteklenmesine İlişkin Uygulama ve Denetim Yönetmeliği",
+            "url": "https://www.mevzuat.gov.tr/File/GeneratePdf?mevzuatNo=22741&mevzuatTur=KurumVeKurulusYonetmeligi&mevzuatTertip=5"
+          },
+          {
+            "label": "Resmî Gazete – 2016/9093 sayılı BKK'ya ilişkin tebliğ (personel eşikleri)",
+            "url": "https://www.resmigazete.gov.tr/eskiler/2016/09/20160930-11.htm"
+          },
+          {
+            "label": "Resmî Gazete – 5746 Genel Tebliği Seri No:10 (04.09.2025)",
+            "url": "https://www.resmigazete.gov.tr/eskiler/2025/09/20250904-4.htm"
           }
         ]
       },
       {
-        slug: 'yatirim-bolgesel',
-        num: '04',
-        name: 'Yatırım ve Bölgesel Destekler',
-        image: 'assets/img/pexels-257700.jpg',
-        accent: 'bg-amber-500/95 text-white',
-        shortDesc: 'Yatırım teşvik, HAMLE, teknokent, kalkınma ajansı ve IPARD destekleri.',
-        fullDesc: 'Makine-teçhizat ve tesis yatırımları için Yatırım Teşvik Belgesi, Teknoloji Odaklı Sanayi Hamlesi (HAMLE), teknokent ve TEKMER avantajları, kalkınma ajansı mali destekleri ve TKDK IPARD hibeleri.',
-        tags: ['Yatırım Teşvik', 'HAMLE', 'Teknokent', 'Kalkınma Ajansı', 'TKDK IPARD'],
-        benefits: { rate: 'KDV & Gümrük Muafiyeti / %50-%75 Hibe', limit: 'Yatırım Tutarına Göre', duration: '24 – 48 Ay', who: 'Sanayi, Tarım/Gıda, Teknoloji Firmaları', period: 'Sürekli / Çağrı Bazlı' },
-        criteria: [
-          'Yeni tesis kurulumu, kapasite artışı veya modernizasyon yatırımı planlamak',
-          'Yatırımın yapılacağı bölgenin teşvik haritasına uygun bütçe kurgulamak',
-          'Makine-teçhizat listesi ve fizibilite raporunu mevzuata uygun hazırlamak'
+        "slug": "tekmer",
+        "num": "04",
+        "name": "TEKMER",
+        "title": "TEKMER (KOSGEB Teknoloji Merkezleri)",
+        "image": "assets/img/unsplash-1552664730-d307ca884978.jpg",
+        "accent": "bg-orange-500/95 text-white",
+        "shortDesc": "KOSGEB onaylı teknoloji merkezlerinde kuluçka, mentörlük ve 5746 muafiyetlerinden yararlanma.",
+        "fullDesc": "TEKMER, KOSGEB tarafından 'TEKMER adı kullanım hakkı' verilen ve teknoloji/yenilik odaklı girişimci ve işletmelere ön kuluçka, kuluçka ve kuluçka sonrası hizmet sunan teknoloji merkezidir. Girişimciler başvurularını doğrudan ilgili TEKMER'e yapar; kabul, mezuniyet ve çıkarılma kararlarını TEKMER bünyesindeki Proje Değerlendirme Kurulu verir. GOODSAN, uygun TEKMER'in seçimi, Ar-Ge/inovasyon projesinin hazırlanması ve kabul sonrası teşvik süreçlerinde destek verir.",
+        "tags": [
+          "Teknoloji Merkezi Destek Programı",
+          "Kuluçka",
+          "Teknogirişim"
         ],
-        programGroups: [
+        "benefits": {
+          "rate": "5746 muafiyetleri (onaylı projede)",
+          "limit": "Çalışma alanı + mentörlük hizmetleri",
+          "duration": "Proje süresince",
+          "who": "Teknoloji odaklı girişimci ve KOBİ'ler",
+          "period": "Sürekli (TEKMER'e başvuru)"
+        },
+        "criteria": [
+          "Ar-Ge ve/veya ürün, süreç, hizmet yeniliği içeren teknoloji odaklı iş fikri veya proje",
+          "İlgili TEKMER'in temasıyla uyum (yazılım, yapay zekâ, savunma, medikal, enerji vb.)",
+          "TEKMER Proje Değerlendirme Kurulu'nun kabul kararı",
+          "Teknogirişim: ölçeklenebilir iş modeli olan teknoloji/yenilik tabanlı işletme"
+        ],
+        "programGroups": [
           {
-            groupName: 'Yatırım ve Bölgesel Teşvikler',
-            items: [
-              { code: 'YTB', name: 'Yatırım Teşvik Belgesi', desc: 'KDV istisnası, gümrük vergisi muafiyeti, vergi indirimi ve SGK işveren hissesi desteği.', rate: 'Vergi & Muafiyet' },
-              { code: 'HAMLE', name: 'Teknoloji Odaklı Sanayi Hamlesi', desc: 'Orta-yüksek ve yüksek teknolojili ürünlerin uçtan uca üretim yatırımları.', rate: 'Stratejik Teşvik' },
-              { code: 'KA', name: 'Kalkınma Ajansı Mali Destekleri', desc: 'Bölgesel rekabet gücü, dijitalleşme ve yeşil dönüşüm hibe programları.', rate: '%50-%75 Hibe' },
-              { code: 'IPARD', name: 'TKDK IPARD III Programı', desc: 'Tarım, gıda işleme ve kırsal kalkınma yatırımları için AB destekli hibeler.', rate: '%50-%70 Hibe' }
+            "groupName": "Girişimciye Sunulan Hizmetler",
+            "items": [
+              {
+                "code": "",
+                "name": "Ön Kuluçka",
+                "desc": "Henüz şirket kurmamış girişimcilere eğitim, mentörlük, fikir doğrulama ve iş geliştirme hizmeti.",
+                "rate": "TEKMER hizmeti"
+              },
+              {
+                "code": "",
+                "name": "Kuluçka",
+                "desc": "Çalışma alanı, teknik danışmanlık, koçluk, yatırımcı ağı, ortak kullanım alanı/makine/yazılım ve hızlandırıcı program.",
+                "rate": "TEKMER hizmeti"
+              },
+              {
+                "code": "",
+                "name": "5746 Sayılı Kanun Muafiyetleri",
+                "desc": "Ar-Ge/inovasyon projesi Proje Değerlendirme Kurulu'nca onaylanan teknogirişim, proje süresince 5746 teşviklerinden yararlanır.",
+                "rate": "Gelir vergisi stopajı, SGK, damga vergisi"
+              }
             ]
+          },
+          {
+            "groupName": "TEKMER İşleticilerine KOSGEB Desteği",
+            "items": [
+              {
+                "code": "",
+                "name": "Kuruluş Desteği",
+                "desc": "Yeni TEKMER'lerin yazılım, personel, eğitim, danışmanlık, organizasyon ve tanıtım giderleri; 3 yıl.",
+                "rate": "%100 hibe, yıllık 6.506.000 TL"
+              },
+              {
+                "code": "",
+                "name": "Performans Desteği",
+                "desc": "Kuruluş desteğini tamamlayan TEKMER'lerin 7 yıla kadar performansa bağlı desteği.",
+                "rate": "Hibe, yıllık 6.506.000 TL"
+              },
+              {
+                "code": "",
+                "name": "Hızlandırma Desteği",
+                "desc": "Çağrı bazlı hızlandırma programları (ör. 2026-01 COP31 çağrısı); en az 10 işletme, THS 6+.",
+                "rate": "%100 geri ödemeli"
+              }
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "label": "KOSGEB – Teknoloji Merkezi Destek Programı",
+            "url": "https://www.kosgeb.gov.tr/site/tr/genel/destekdetay/9297/teknoloji-merkezi-destek-programi"
+          },
+          {
+            "label": "KOSGEB – Teknoloji Merkezi DP Uygulama Esasları (UE-41, yürürlük 07/10/2025)",
+            "url": "https://webdosya.kosgeb.gov.tr/Content/Upload/Dosya/TKENOLOJ%C4%B0%20MERKEZ%C4%B0%20DP/2025.10.06/Teknoloji_Merkezi_Destek_Program%C4%B1_Uygulama_Esaslar%C4%B1.pdf"
+          },
+          {
+            "label": "KOSGEB – Teknoloji Merkezlerine Yeni Destek Programı (09.10.2025)",
+            "url": "https://www.kosgeb.gov.tr/site/tr/genel/detay/9300/kosgebden-teknoloji-merkezlerine-yeni-destek-programi"
+          },
+          {
+            "label": "KOSGEB – TEKMER Destek Programı (eski program)",
+            "url": "https://www.kosgeb.gov.tr/site/tr/genel/destekdetay/9102/tekmer-destek-programi"
           }
         ]
       },
       {
-        slug: 'ihracat',
-        num: '05',
-        name: 'İhracat',
-        image: 'assets/img/pexels-906494.jpg',
-        accent: 'bg-cyan-600/90 text-white',
-        shortDesc: 'Ticaret Bakanlığı ihracat destekleri ve Turquality markalaşma programı.',
-        fullDesc: 'İmalat ve bilişim/hizmet sektörlerine yönelik Ticaret Bakanlığı ihracat destekleri, yurt dışı pazarlama, fuar, reklam, birim kira destekleri ve küresel markalaşma için Turquality programı.',
-        tags: ['Ticaret Bakanlığı İhracat Destekleri', 'Turquality', 'E-İhracat'],
-        benefits: { rate: '%50 – %70', limit: 'Yıllık Program Bazlı', duration: 'Sürekli / 5 Yıl (Turquality)', who: 'İhracatçı İmalat & Bilişim Firmaları', period: 'Sürekli' },
-        criteria: [
-          'Türkiye\'de yerleşik ticari faaliyet gösteren sermaye şirketi olmak',
-          'Yurt dışı tescilli marka veya küresel pazara açılma stratejisine sahip olmak',
-          'İhracatçı birliklerine üyelik ve DYS sistemine kayıt süreçlerini tamamlamak'
+        "slug": "teknopark",
+        "num": "05",
+        "name": "Teknopark",
+        "title": "Teknopark (Teknoloji Geliştirme Bölgesi) Teşvikleri",
+        "image": "assets/img/unsplash-1486406146926-c627a92ad1ab.jpg",
+        "accent": "bg-sky-600/90 text-white",
+        "shortDesc": "4691 sayılı Kanun kapsamında teknoparkta kazanç istisnası, stopaj, SGK ve KDV avantajları.",
+        "fullDesc": "Teknoloji Geliştirme Bölgelerinde (teknopark) yer alan firmalar, yönetici şirketin onayladığı Ar-Ge, yazılım veya tasarım projeleri için 4691 sayılı Kanun kapsamında 31/12/2028'e kadar vergi istisnalarından yararlanır. Firma, projesini yönetici şirkete elektronik ortamda sunar; uzman değerlendirmesi sonrası proje kabul belgesi ve yer tahsisi yapılır. GOODSAN proje dosyası hazırlığı, teknopark başvurusu ve muafiyetlerin uygulanmasına ilişkin süreçlerde destek verir.",
+        "tags": [
+          "4691 Sayılı Kanun",
+          "Kurumlar Vergisi İstisnası",
+          "Gelir Vergisi Stopaj Teşviki"
         ],
-        programGroups: [
+        "benefits": {
+          "rate": "Bölge kazancında %100 GV/KV istisnası",
+          "limit": "Stopaj: 40 brüt asgari ücrete kadar",
+          "duration": "31/12/2028'e kadar",
+          "who": "Teknoparkta Ar-Ge/yazılım yapan firmalar",
+          "period": "Sürekli (yönetici şirkete başvuru)"
+        },
+        "criteria": [
+          "Yönetici şirket tarafından kabul edilen ve proje kabul belgesi alınan Ar-Ge, yazılım veya tasarım projesi",
+          "Bölgede yer tahsisi ve bölge işletme yönergesine uyum",
+          "Personelin Bölgede fiilen çalışması (uzaktan çalışma %20 sınırı, onaylı istisnalar hariç)",
+          "Destek personeli Ar-Ge/tasarım personelinin %10'unu (15 kişiye kadar firmada %20) aşmamalı"
+        ],
+        "programGroups": [
           {
-            groupName: 'İhracat ve Markalaşma Programları',
-            items: [
-              { code: 'İhracat', name: 'Ticaret Bakanlığı Mal ve Hizmet İhracatı Destekleri', desc: 'Yurt dışı fuar, pazar araştırması, marka tescil, reklam ve birim kira destekleri.', rate: '%50-%70' },
-              { code: 'TRQ', name: 'Turquality ve Marka Destek Programı', desc: 'Türk markalarının uluslararası pazarlarda küresel oyuncu haline gelmesi için kapsamlı destek.', rate: '%50 Destek' },
-              { code: 'E-İhracat', name: 'E-İhracat Destekleri', desc: 'Yurt dışı pazaryeri komisyon, dijital reklam ve sipariş karşılama destekleri.', rate: '%50-%70' }
+            "groupName": "4691 Sayılı Kanun Teşvikleri",
+            "items": [
+              {
+                "code": "",
+                "name": "Gelir / Kurumlar Vergisi İstisnası",
+                "desc": "Münhasıran Bölgedeki yazılım, tasarım ve Ar-Ge faaliyetlerinden elde edilen kazanç vergiden müstesnadır.",
+                "rate": "%100, 31/12/2028'e kadar"
+              },
+              {
+                "code": "",
+                "name": "Gelir Vergisi Stopajı Teşviki",
+                "desc": "Ar-Ge, tasarım ve destek personeli ücretinin brüt asgari ücretin 40 katına kadar kısmına ait gelir vergisi terkin edilir.",
+                "rate": "%100 (40 kat sınırı)"
+              },
+              {
+                "code": "",
+                "name": "SGK İşveren Hissesi Desteği",
+                "desc": "Stopaj teşvikinden yararlanan personelin sigorta primi işveren hissesinin yarısı Hazine'ce karşılanır (5746 m.3/3).",
+                "rate": "İşveren hissesinin %50'si"
+              },
+              {
+                "code": "",
+                "name": "Damga Vergisi ve Gümrük İstisnası",
+                "desc": "Teşvikli ücret kâğıtları (40 kat sınırına kadar) ve Ar-Ge amaçlı ithalat damga vergisi, gümrük vergisi ve harçtan muaftır.",
+                "rate": "İstisna"
+              },
+              {
+                "code": "",
+                "name": "KDV İstisnası (KDVK Geçici 20)",
+                "desc": "Bölgede üretilen belirli uygulama yazılımlarının teslim ve hizmetleri KDV'den müstesnadır.",
+                "rate": "31/12/2028'e kadar"
+              },
+              {
+                "code": "",
+                "name": "Temel Bilimler Mezunu İstihdam Desteği",
+                "desc": "Desteklenecek programlardan lisans mezunu Ar-Ge personeline 2 yıl boyunca brüt asgari ücret kadar destek.",
+                "rate": "Toplam personelin %10'una kadar"
+              }
             ]
+          }
+        ],
+        "sources": [
+          {
+            "label": "4691 sayılı Teknoloji Geliştirme Bölgeleri Kanunu (güncel metin)",
+            "url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.4691.pdf"
+          },
+          {
+            "label": "Teknoloji Geliştirme Bölgeleri Uygulama Yönetmeliği",
+            "url": "https://www.mevzuat.gov.tr/File/GeneratePdf?mevzuatNo=22742&mevzuatTur=KurumVeKurulusYonetmeligi&mevzuatTertip=5"
+          },
+          {
+            "label": "5746 sayılı Kanun (SGK işveren hissesi, m.3/3)",
+            "url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.5746.pdf"
+          },
+          {
+            "label": "GİB – 4691 sayılı Kanun",
+            "url": "https://www.gib.gov.tr/mevzuat/kanun/476"
           }
         ]
       },
       {
-        slug: 'dijital-donusum',
-        num: '06',
-        name: 'Dijital Dönüşüm ve Bakanlık Ar-Ge',
-        image: 'assets/img/pexels-3861969.jpg',
-        accent: 'bg-violet-600/90 text-white',
-        shortDesc: 'Dijital dönüşüm programları ve UDHAM Ar-Ge destekleri.',
-        fullDesc: 'KOBİ\'ler ve sanayi kuruluşları için Sanayi ve Teknoloji Bakanlığı ile KOSGEB dijital dönüşüm programları; ulaştırma, denizcilik ve haberleşme alanında UDHAM Ar-Ge destekleri.',
-        tags: ['Sanayi Bakanlığı Dijital Dönüşüm', 'KOSGEB KOBİ Dijital Dönüşüm', 'UDHAM'],
-        benefits: { rate: '%50 – %75', limit: 'Program Bazlı', duration: '12 – 24 Ay', who: 'KOBİ, Sanayi Kuruluşları, Teknoloji Firmaları', period: 'Çağrı Bazlı' },
-        criteria: [
-          'Üretim süreçlerinde ERP, MES, IoT, yapay zeka veya otomasyon dönüşümü planlamak',
-          'Akredite DDX dijital olgunluk değerlendirme raporu hazırlığına uygun olmak',
-          'Ulaştırma ve haberleşme odaklı yenilikçi Ar-Ge projesi geliştirmek (UDHAM)'
+        "slug": "ihracat",
+        "num": "06",
+        "name": "İhracat Destekleri",
+        "title": "İhracat Destekleri",
+        "image": "assets/img/pexels-906494.jpg",
+        "accent": "bg-cyan-600/90 text-white",
+        "shortDesc": "Ticaret Bakanlığı mal, hizmet ve e-ihracat destekleri ile TURQUALITY® / Marka Destek Programı.",
+        "fullDesc": "Ticaret Bakanlığı; mal ihracatı için 5973 sayılı İhracat Destekleri Hakkında Karar, e-ihracat için 5986 sayılı Karar ve hizmet ihracatı için 2026'da yürürlüğe giren 10962 sayılı Karar kapsamında fuar, pazara giriş, yurt dışı birim, tanıtım, tasarım, markalaşma ve UR-GE giderlerini çoğunlukla %50 oranında (UR-GE'de %75) geri ödemeli olarak destekler. GOODSAN, firmanın hangi destek kalemlerine uygun olduğunu belirler, DYS (Destek Yönetim Sistemi) başvurularını ve harcama belgelerini hazırlar, TURQUALITY® / Marka Destek Programı ön inceleme sürecine eşlik eder.",
+        "tags": [
+          "5973 Sayılı Karar",
+          "E-İhracat (5986)",
+          "TURQUALITY®"
         ],
-        programGroups: [
+        "benefits": {
+          "rate": "%50 (UR-GE %75; hedef ülkede +20 puan)",
+          "limit": "Kalem bazlı yıllık üst limit (TL)",
+          "duration": "Kaleme göre 1–5 yıl",
+          "who": "İhracatçı şirketler ve işbirliği kur.",
+          "period": "Sürekli (harcama sonrası başvuru)"
+        },
+        "criteria": [
+          "TTK 124. maddedeki sermaye/ticaret şirketi veya kooperatif olmak (5973 md. 2)",
+          "Fuar desteği için ihracatçı birliğine üye olmak; başvuruları DYS üzerinden KEP/e-imza ile yapmak",
+          "Tanıtım ve marka desteklerinde yurt içi marka tescili ve hedef ülkede tescil/başvuru bulunması",
+          "Desteğe konu harcamanın Karar ve genelgelerde tanımlı süre ve belgelerle tevsik edilmesi"
+        ],
+        "programGroups": [
           {
-            groupName: 'Dijital Dönüşüm & Bakanlık Programları',
-            items: [
-              { code: 'DDP', name: 'Sanayi ve Teknoloji Bakanlığı Dijital Dönüşüm Programı', desc: 'Sanayi tesislerinin uçtan uca dijitalleşme ve akıllı fabrika yatırımları.', rate: 'Öncelikli Teşvik' },
-              { code: 'KOSGEB', name: 'KOBİ Dijital Dönüşüm Destek Programı', desc: 'Yazılım, donanım ve dijital olgunluk yol haritası uygulama destekleri.', rate: 'Faizsiz / Hibe' },
-              { code: 'UDHAM', name: 'Ulaştırma ve Haberleşme Ar-Ge Destekleri', desc: 'Ulaştırma, denizcilik, havacılık ve haberleşme teknolojileri Ar-Ge hibeleri.', rate: '%75 Hibe' }
+            "groupName": "Şirketlere Yönelik Mal İhracatı Destekleri (5973 sayılı Karar)",
+            "items": [
+              {
+                "code": "Md. 7",
+                "name": "Yurt Dışı Fuar Desteği",
+                "desc": "Yılda en fazla 5 (nitelikli katılımcıda 10) fuar için metrekare bazlı desteğe esas tutar ödenir; prestijli fuarlarda ayrı üst limit vardır.",
+                "rate": "%50 / hedef ülke %70 / %75"
+              },
+              {
+                "code": "Md. 3-6",
+                "name": "Pazara Giriş Belgesi, Yurt Dışı Marka Tescili, Pazara Giriş Projesi ve Pazar Araştırması",
+                "desc": "Belgelendirme/ruhsatlandırma, yurt dışı marka tescili, pazara giriş danışmanlığı ve pazar araştırması seyahat giderleri desteklenir.",
+                "rate": "%50"
+              },
+              {
+                "code": "Md. 11-12",
+                "name": "Yurt Dışı Birim Kira ve Tanıtım Desteği",
+                "desc": "Yurt dışı mağaza, depo, ofis kira giderleri ile yurt dışı reklam/tanıtım harcamaları ülke başına 4 yıla kadar desteklenir.",
+                "rate": "%50"
+              },
+              {
+                "code": "Md. 10",
+                "name": "Küresel Tedarik Zinciri Desteği",
+                "desc": "Yurt dışı ana sanayiye tedarik için makine/yazılım, eğitim, sertifikasyon ve test/analiz giderleri 2 yıl boyunca desteklenir.",
+                "rate": "%50"
+              },
+              {
+                "code": "Md. 14",
+                "name": "Yeşil Mutabakata Uyum Projesi Desteği",
+                "desc": "Avrupa Yeşil Mutabakatı'na uyum için alınan danışmanlık hizmetleri 5 yıl boyunca desteklenir.",
+                "rate": "%50"
+              },
+              {
+                "code": "Md. 15-16",
+                "name": "Tasarım Destekleri",
+                "desc": "Tasarımcı şirket/tasarım ofisleri ile gemi-yat sektöründeki firmaların tasarım ve yurt dışı tanınırlık giderleri desteklenir.",
+                "rate": "%50"
+              }
             ]
+          },
+          {
+            "groupName": "Markalaşma ve İşbirliği Kuruluşu Destekleri",
+            "items": [
+              {
+                "code": "TURQUALITY®",
+                "name": "TURQUALITY® Destek Programı",
+                "desc": "Küresel marka potansiyeli olan markaların tanıtım, birim, istihdam, danışmanlık ve kurumsal altyapı giderleri hedef pazar başına 5 yıl desteklenir.",
+                "rate": "%50"
+              },
+              {
+                "code": "Marka",
+                "name": "Marka Destek Programı",
+                "desc": "Programa alınan markaların tanıtım, fuar, birim, tescil ve danışmanlık giderleri 4 yıl boyunca desteklenir.",
+                "rate": "%50"
+              },
+              {
+                "code": "UR-GE",
+                "name": "Uluslararası Rekabetçiliğin Geliştirilmesi (UR-GE)",
+                "desc": "İhracatçı birlikleri ve işbirliği kuruluşlarının küme projelerinde ihtiyaç analizi, eğitim, danışmanlık ve yurt dışı pazarlama faaliyetleri 3 (+2) yıl desteklenir.",
+                "rate": "%75"
+              },
+              {
+                "code": "Md. 23-25",
+                "name": "Sanal Fuar Organizasyonu, Ticaret ve Alım Heyetleri",
+                "desc": "İşbirliği kuruluşlarının düzenlediği sanal fuar, sektörel ticaret/alım heyeti ve sanal ticaret heyeti giderleri desteklenir.",
+                "rate": "%50"
+              }
+            ]
+          },
+          {
+            "groupName": "E-İhracat ve Hizmet İhracatı",
+            "items": [
+              {
+                "code": "5986",
+                "name": "E-İhracat Destekleri",
+                "desc": "Yurt dışı pazaryeri reklam, komisyon, sipariş karşılama, çevrim içi mağaza ve entegrasyon giderleri pazaryeri/ülke başına 3 yıl desteklenir.",
+                "rate": "%50"
+              },
+              {
+                "code": "10962",
+                "name": "Hizmet Sektörlerinin Desteklenmesi",
+                "desc": "Bilişim, sağlık turizmi, eğitim, teknik müşavirlik, lojistik vb. hizmet ihracatçılarının tanıtım, birim, belge ve markalaşma giderleri desteklenir.",
+                "rate": "%50 (bazı kalemler %75)"
+              }
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "label": "Ticaret Bakanlığı – 5973 sayılı İhracat Destekleri Hakkında Karar (güncel metin, 7/3/2026 değişikliği dahil)",
+            "url": "https://ticaret.gov.tr/data/69afdacb269de120c032b73a/5973%20Say%C4%B1l%C4%B1%20Karar.pdf"
+          },
+          {
+            "label": "Ticaret Bakanlığı – 5973 sayılı Karar 2026 Destek Üst Limitleri",
+            "url": "https://ticaret.gov.tr/destekler/ihracat-destekleri/5973-sayili-ihracat-destekleri-hakkinda-karar-destek-ust-limitleri"
+          },
+          {
+            "label": "Ticaret Bakanlığı – 5986 sayılı E-İhracat Destekleri Hakkında Karar (17/1/2026 değişikliği dahil)",
+            "url": "https://ticaret.gov.tr/data/632b13e013b8767974670b91/E-ihracat%20Karar.pdf"
+          },
+          {
+            "label": "Ticaret Bakanlığı – 10962 sayılı Hizmet İhracatının Tanımlanması, Sınıflandırılması ve Hizmet Sektörlerinin Desteklenmesi Hakkında Karar",
+            "url": "https://ticaret.gov.tr/data/69a9d756269de18b843851b7/%C3%87er%C3%A7eve%20Karar.pdf"
+          },
+          {
+            "label": "TURQUALITY® resmi sitesi",
+            "url": "https://turquality.com.tr/"
           }
         ]
       },
       {
-        slug: 'arge-tasarim-merkezi',
-        num: '07',
-        name: 'Ar-Ge ve Tasarım Merkezi',
-        image: 'assets/img/pexels-3861958.jpg',
-        accent: 'bg-teal-600/90 text-white',
-        shortDesc: 'Ar-Ge ve Tasarım Merkezi kuruluş ve süreç danışmanlığı.',
-        fullDesc: '5746 sayılı Kanun kapsamında Ar-Ge ve Tasarım Merkezi kuruluşu, bakanlık belgelendirme süreçleri, yıllık faaliyet raporu hazırlığı ve merkez faaliyetlerinin yürütülmesinde uçtan uca danışmanlık.',
-        tags: ['Ar-Ge Merkezi Danışmanlığı', 'Tasarım Merkezi Danışmanlığı', '5746 Sayılı Kanun'],
-        benefits: { rate: '%100 Ar-Ge İndirimi & Gelir Vergisi Stopajı', limit: 'Sürekli Vergi Avantajı', duration: 'Sürekli', who: '15+ Ar-Ge veya 10+ Tasarım Personelli Firmalar', period: 'Sürekli' },
-        criteria: [
-          'Ar-Ge Merkezi için en az 15 (belirli sektörlerde 30), Tasarım Merkezi için en az 10 tam zaman eşdeğer personel',
-          'Fiziki olarak ayrılmış, güvenliği sağlanmış müstakil merkez alanı',
-          'Sürdürülebilir Ar-Ge/tasarım proje portföyü ve kurumsal yönetim altyapısı'
+        "slug": "yatirim-tesvik",
+        "num": "07",
+        "name": "Yatırım Teşvik Desteği",
+        "title": "Yatırım Teşvik Belgesi ve Devlet Yardımları",
+        "image": "assets/img/pexels-257700.jpg",
+        "accent": "bg-amber-500/95 text-white",
+        "shortDesc": "9903 sayılı Karar kapsamında KDV istisnası, gümrük muafiyeti, vergi indirimi ve SGK desteği.",
+        "fullDesc": "Yatırım Teşvik Belgesi, 9903 sayılı Yatırımlarda Devlet Yardımları Hakkında Karar (RG 30.05.2025) kapsamında Türkiye Yüzyılı Kalkınma Hamlesi, Sektörel Teşvik Sistemi ve bölgesel teşviklerden yararlanmayı sağlar. Destekler arasında KDV istisnası, gümrük vergisi muafiyeti, vergi indirimi, sigorta primi işveren hissesi desteği, faiz/kâr payı veya makine desteği ve yatırım yeri tahsisi bulunur. GOODSAN; program seçimi, sabit yatırım ve makine-teçhizat listesinin kurgulanması, E-TUYS başvurusu, revizyon ve tamamlama vizesi süreçlerinde destek verir.",
+        "tags": [
+          "9903 sayılı Karar",
+          "E-TUYS",
+          "Türkiye Yüzyılı Kalkınma Hamlesi"
         ],
-        programGroups: [
+        "benefits": {
+          "rate": "KDV + GV muafiyeti, YKO %20–%50",
+          "limit": "Asgari SYT 6–12 Mn TL (2025)",
+          "duration": "Yatırım süresi azami 3 yıl",
+          "who": "Gerçek/tüzel kişi yatırımcılar",
+          "period": "Sürekli (E-TUYS), 31.12.2030'a kadar"
+        },
+        "criteria": [
+          "Yatırım konusunun Karar ekindeki (EK-3) sektör ve şartlara uygun olması",
+          "Asgari sabit yatırım tutarı: 1. ve 2. bölgede 12 Mn TL, diğer bölgelerde 6 Mn TL (2025; her yıl güncellenir)",
+          "Başvurudan önce yapılmış yatırım harcamalarının belge kapsamına alınmaması (önce başvuru, sonra harcama)",
+          "Belge E-TUYS üzerinden alınır; yatırım sonunda tamamlama vizesi için süresinde başvurulur"
+        ],
+        "programGroups": [
           {
-            groupName: '5746 Sayılı Kanun Hizmetlerimiz',
-            items: [
-              { code: 'Ar-Ge M.', name: 'Ar-Ge Merkezi Kuruluş ve Belgelendirme', desc: 'Ön fizibilite, başvuru dosyası hazırlığı, hakem denetimi ve bakanlık komisyon süreci.', rate: 'Vergi & SGK Avantajı' },
-              { code: 'Tasarım M.', name: 'Tasarım Merkezi Kuruluş ve Süreç Yönetimi', desc: 'Endüstriyel tasarım ve ürün geliştirme ekiplerinin merkeze dönüştürülmesi.', rate: 'Vergi & SGK Avantajı' },
-              { code: 'Süreç', name: 'Yıllık Faaliyet Raporu ve Denetim Danışmanlığı', desc: 'Mevcut merkezlerin sürdürülebilirliği, yıllık raporlama ve mevzuat uyumu.', rate: 'Sürekli Destek' }
+            "groupName": "Türkiye Yüzyılı Kalkınma Hamlesi",
+            "items": [
+              {
+                "code": "THP",
+                "name": "Teknoloji Hamlesi Programı",
+                "desc": "Öncelikli ürün listesindeki orta-yüksek ve yüksek teknolojili ürünlere yönelik, komite tarafından proje bazında değerlendirilen yatırımlar.",
+                "rate": "YKO %50 + faiz/makine desteği"
+              },
+              {
+                "code": "YKHP",
+                "name": "Yerel Kalkınma Hamlesi Programı",
+                "desc": "Her il için belirlenen yerel yatırım konularında, Kalkınma Ajansları Genel Müdürlüğü yürütümünde proje bazlı destek.",
+                "rate": "YKO %50 + faiz/makine desteği"
+              },
+              {
+                "code": "SHP",
+                "name": "Stratejik Hamle Programı",
+                "desc": "Dışa bağımlılığı azaltan, katma değeri yüksek stratejik yatırımlar; asgari 100 Mn TL (yüksek teknoloji) / 200 Mn TL.",
+                "rate": "YKO %40 + faiz/makine desteği"
+              }
             ]
+          },
+          {
+            "groupName": "Sektörel Teşvik Sistemi",
+            "items": [
+              {
+                "code": "",
+                "name": "Öncelikli Yatırımlar Teşvik Sistemi",
+                "desc": "Dijital/yeşil dönüşüm, Ar-Ge, test merkezi, belirli enerji, madencilik, lojistik ve eğitim gibi Kararda sayılan konular.",
+                "rate": "YKO %30, faiz desteği 12,5 puan"
+              },
+              {
+                "code": "",
+                "name": "Hedef Yatırımlar Teşvik Sistemi",
+                "desc": "EK-3'teki sektörlerde şartları sağlayan yatırımlar; faiz desteği yalnızca 4., 5. ve 6. bölgelerde.",
+                "rate": "YKO %20 (İstanbul hariç)"
+              }
+            ]
+          },
+          {
+            "groupName": "Başlıca Destek Unsurları",
+            "items": [
+              {
+                "code": "KDV/GV",
+                "name": "KDV İstisnası ve Gümrük Vergisi Muafiyeti",
+                "desc": "Belge kapsamındaki yerli ve ithal makine-teçhizat ile yazılım/gayri maddi hak alımlarında.",
+                "rate": "%100 istisna/muafiyet"
+              },
+              {
+                "code": "Vİ",
+                "name": "Vergi İndirimi",
+                "desc": "Yatırıma katkı tutarına ulaşıncaya kadar kurumlar/gelir vergisi %60 indirimli uygulanır.",
+                "rate": "YKO %20–%50"
+              },
+              {
+                "code": "SGK",
+                "name": "Sigorta Primi İşveren Hissesi Desteği",
+                "desc": "Asgari ücret üzerinden; bölgesel olarak 2. bölgede 1 yıldan 6. bölgede 12 yıla, Hamle programlarında 8 yıl (6. bölgede 12 yıl).",
+                "rate": "İşveren hissesi (bölgeye göre)"
+              },
+              {
+                "code": "FKD",
+                "name": "Faiz/Kâr Payı veya Makine Desteği",
+                "desc": "Hamle programlarında makine bedelinin %25'i geri ödemesiz makine desteği ya da faiz/kâr payı desteği; ikisi birlikte kullanılamaz.",
+                "rate": "Azami SYT %10–%20"
+              },
+              {
+                "code": "",
+                "name": "Yatırım Yeri Tahsisi",
+                "desc": "Teşvik belgeli yatırımlara Hazine taşınmazı tahsisi; Hamle yatırımlarında Sanayi Bölgeleri GM usulleriyle.",
+                "rate": "Tahsis"
+              }
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "label": "Resmî Gazete 30.05.2025 / 32915 – 9903 sayılı Karar (PDF)",
+            "url": "https://www.resmigazete.gov.tr/eskiler/2025/05/20250530-2.pdf"
+          },
+          {
+            "label": "Resmî Gazete 09.07.2025 / 32951 – Teknoloji Hamlesi Programı Tebliğ değişikliği",
+            "url": "https://www.resmigazete.gov.tr/eskiler/2025/07/20250709-14.htm"
+          }
+        ]
+      },
+      {
+        "slug": "hamle",
+        "num": "08",
+        "name": "HAMLE Programı",
+        "title": "Teknoloji Hamlesi Programı (HAMLE)",
+        "image": "assets/img/unsplash-1581091226825-a6a2a5aee158.jpg",
+        "accent": "bg-rose-600/90 text-white",
+        "shortDesc": "Orta-yüksek ve yüksek teknolojili ürün yatırımlarına teşvik, Ar-Ge hibesi ve KOSGEB desteği.",
+        "fullDesc": "Eski adıyla Teknoloji Odaklı Sanayi Hamlesi Programı (HAMLE), 9 Temmuz 2025'ten itibaren 9903 sayılı Karar kapsamındaki Teknoloji Hamlesi Programı olarak yürütülmektedir. Öncelikli ürün listesindeki ürünlere yönelik projelerde yatırım teşvikleri, TÜBİTAK 1511 Ar-Ge hibesi ve KOBİ'ler için KOSGEB Stratejik Ürün Destek Programı tek pencereden sağlanır. GOODSAN; çağrı ve ürün listesi uyumunu, iş planını, Ar-Ge bileşenini ve Program Portalı başvurusunu birlikte hazırlar.",
+        "tags": [
+          "Teknoloji Hamlesi",
+          "TÜBİTAK 1511",
+          "KOSGEB Stratejik Ürün"
+        ],
+        "benefits": {
+          "rate": "Ar-Ge: KOBİ %75 / Büyük %60",
+          "limit": "Faiz/makine desteği ≤ 240 Mn TL",
+          "duration": "Yatırım azami 3 yıl; Ar-Ge çağrıya göre",
+          "who": "Orta-yüksek/yüksek teknoloji üreticileri",
+          "period": "Çağrı bazlı (hamle.gov.tr)"
+        },
+        "criteria": [
+          "Türkiye'de yerleşik sermaye şirketi olmak",
+          "Üretilecek ürünün çağrı ekindeki Öncelikli Ürün Listesi'nde yer alması ve çağrı planıyla uyumlu olması",
+          "Aynı proje için açık başka bir teşvik belgesinin bulunmaması",
+          "Komite değerlendirmesinde yeterli puan almak (70 puan eşiği; paydaşlı yürütme şartı konabilir)"
+        ],
+        "programGroups": [
+          {
+            "groupName": "Teknoloji Hamlesi Programı Bileşenleri",
+            "items": [
+              {
+                "code": "THP",
+                "name": "Yatırım Bileşeni (Teşvik Belgesi)",
+                "desc": "Komite onayıyla ayrı başvuru gerekmeksizin düzenlenen belge: KDV istisnası, gümrük muafiyeti, vergi indirimi, SGK işveren hissesi, faiz veya makine desteği, yer tahsisi.",
+                "rate": "YKO %50; faiz/makine ≤ SYT %15-20"
+              },
+              {
+                "code": "1511",
+                "name": "TÜBİTAK 1511 – Ar-Ge Bileşeni",
+                "desc": "Projenin Ar-Ge kısmı TÜBİTAK 1511 kapsamında PRODİS üzerinden desteklenir ve izlenir; %10 genel gider payı eklenir.",
+                "rate": "KOBİ %75, büyük %60 hibe"
+              },
+              {
+                "code": "KOSGEB",
+                "name": "KOSGEB Stratejik Ürün Destek Programı",
+                "desc": "KOBİ'lerin makine, yazılım, personel, numune ve hizmet alımı giderleri için geri ödemeli/geri ödemesiz destek.",
+                "rate": "%60 (karma); çağrıya göre limit"
+              },
+              {
+                "code": "",
+                "name": "Proje Bazlı Devlet Yardımı",
+                "desc": "Çok büyük ölçekli stratejik projelerde 2016/9495 sayılı Karar kapsamında ayrıca değerlendirilebilen, alım garantisi gibi unsurlar içerebilen destek.",
+                "rate": "Karar bazlı"
+              }
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "label": "Resmî Gazete 09.07.2025 / 32951 – Teknoloji Hamlesi Programı Uygulama Usul ve Esasları Tebliği değişikliği",
+            "url": "https://www.resmigazete.gov.tr/eskiler/2025/07/20250709-14.htm"
+          },
+          {
+            "label": "Resmî Gazete 08.05.2026 / 33247 – Tebliğ değişikliği",
+            "url": "https://www.resmigazete.gov.tr/eskiler/2026/05/20260508-14.htm"
+          },
+          {
+            "label": "TÜBİTAK 1511 – Teknoloji Odaklı Sanayi Hamlesi Programı",
+            "url": "https://tubitak.gov.tr/en/funds/sanayi/ulusal-destek-programlari/1511-research-technology-development-and-innovation-projects-priority-areas-g-p-technology-focused-industrial-movement-program"
+          },
+          {
+            "label": "Resmî Gazete 30.05.2025 – 9903 sayılı Karar (m.6, 15, 16, 18, 20)",
+            "url": "https://www.resmigazete.gov.tr/eskiler/2025/05/20250530-2.pdf"
+          },
+          {
+            "label": "KOSGEB Stratejik Ürün Destek Programı Uygulama Esasları (rev. 24.03.2026)",
+            "url": "https://webdosya.kosgeb.gov.tr/Content/Upload/Dosya/Stratejik%20Urun/2026/Stratejik_U%CC%88ru%CC%88n_Destek_Program%C4%B1_Uygulama_Esaslar%C4%B1_28.12.2020_Sonras%C4%B1_I%CC%87c%CC%A7in_Revizyon_24.03.2026.pdf"
+          }
+        ]
+      },
+      {
+        "slug": "kalkinma-ajansi",
+        "num": "09",
+        "name": "Kalkınma Ajansı Destekleri",
+        "title": "Kalkınma Ajansı Destekleri",
+        "image": "assets/img/unsplash-1522071820081-009f0129c71c.jpg",
+        "accent": "bg-lime-600/90 text-white",
+        "shortDesc": "26 kalkınma ajansının proje teklif çağrıları, fizibilite, güdümlü proje ve faizsiz kredi destekleri.",
+        "fullDesc": "Türkiye'nin 26 bölgesinde Sanayi ve Teknoloji Bakanlığı koordinasyonunda çalışan kalkınma ajansları; bölge planı ve yıllık çalışma programına göre mali ve teknik destek sağlar. Mali destekler proje teklif çağrısı, güdümlü proje, fizibilite, faizsiz kredi ve finansman (faiz) desteği şeklinde verilir; başvurular KAYS üzerinden alınır. GOODSAN; Ankara Kalkınma Ajansı başta olmak üzere açık programların takibi, uygunluk analizi, proje ve bütçe hazırlığı ile KAYS başvurusunda destek verir.",
+        "tags": [
+          "Ankara Kalkınma Ajansı",
+          "Mali Destek Programı",
+          "KAYS"
+        ],
+        "benefits": {
+          "rate": "Kâr amaçlı işletmeler için azami %50",
+          "limit": "Program bazlı (ör. 0,5–5 Mn TL)",
+          "duration": "Program bazlı (fizibilite ≤ 1 yıl)",
+          "who": "İşletme, kooperatif, kamu kurumu, STK",
+          "period": "Çağrı bazlı (yıllık çalışma programı)"
+        },
+        "criteria": [
+          "Projenin ajansın bölge planı ve ilan edilen programın öncelikleriyle uyumlu olması",
+          "Başvuru sahibinin ilgili başvuru rehberinde uygun başvuru sahibi olarak sayılması",
+          "Kâr amaçlı başvurularda toplam uygun maliyetin en az %50'sinin eş finansmanla karşılanması",
+          "Başvurunun rehberdeki takvim içinde KAYS üzerinden yapılması (aşamalı çağrılarda önce ön başvuru)"
+        ],
+        "programGroups": [
+          {
+            "groupName": "Doğrudan Finansman Destekleri",
+            "items": [
+              {
+                "code": "MDP",
+                "name": "Proje Teklif Çağrısı (Mali Destek Programı)",
+                "desc": "Belirli öncelik ve koşullarla ilan edilen programlara rekabetçi proje başvurusu; asgari/azami tutarlar programa göre belirlenir.",
+                "rate": "İşletmeler için ≤ %50"
+              },
+              {
+                "code": "",
+                "name": "Aşamalı Proje Teklif Çağrısı",
+                "desc": "Önce ön proje, uygun bulunanlardan nihai başvuru alınan iki aşamalı çağrı yöntemi.",
+                "rate": "Program bazlı"
+              },
+              {
+                "code": "GPD",
+                "name": "Güdümlü Proje Desteği",
+                "desc": "Çağrısız, ajansın belirlediği bölgesel öncelikli projelere doğrudan destek; uygulama süresi en fazla 2 yıl.",
+                "rate": "Azami %90"
+              },
+              {
+                "code": "FZD",
+                "name": "Fizibilite Desteği",
+                "desc": "Kamu kurumları, OSB, teknopark, kooperatif ve STK'ların fizibilite çalışmalarına çağrısız destek; firmalar doğrudan yararlanamaz.",
+                "rate": "KİK 21/f limitinin 2 katına kadar"
+              }
+            ]
+          },
+          {
+            "groupName": "Kredi ve Teknik Destekler",
+            "items": [
+              {
+                "code": "",
+                "name": "Faizsiz Kredi Desteği",
+                "desc": "Kâr amaçlı işletmelere aracı kuruluş eliyle; en az 6 ay ödemesiz, en fazla 3 yılda faizsiz geri ödenen kredi.",
+                "rate": "Program bazlı"
+              },
+              {
+                "code": "",
+                "name": "Finansman (Faiz) Desteği",
+                "desc": "Kâr amaçlı işletmelerin aracı kuruluş kredilerinin finansman giderlerinin karşılanması.",
+                "rate": "Program bazlı"
+              },
+              {
+                "code": "TD",
+                "name": "Teknik Destek",
+                "desc": "Eğitim, danışmanlık, geçici uzman ve program/proje hazırlığına katkı; doğrudan nakit verilmez.",
+                "rate": "Ayni destek"
+              }
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "label": "Ankara Kalkınma Ajansı – Ajans Destekleri",
+            "url": "https://ankaraka.org.tr/ajans-destekleri"
+          },
+          {
+            "label": "Ankara KA – 2026 Anadoludakiler Kırsal Kalkınma Mali Destek Programı (TR51/26/ALT_KIR)",
+            "url": "https://ankaraka.org.tr/2026-yili-anadoludakiler-kirsal-kalkinma-mali-destek-programi-0"
+          },
+          {
+            "label": "Ankara KA – Başvuru süreleri uzatıldı (23.11.2026)",
+            "url": "https://ankaraka.org.tr/anadoludakiler-kirsal-kalkinma-mali-destek-programi-basvuru-sureleri-uzatildi"
+          },
+          {
+            "label": "Kalkınma Ajansları Genel Müdürlüğü",
+            "url": "https://ka.gov.tr/"
+          }
+        ]
+      },
+      {
+        "slug": "dijital-donusum",
+        "num": "10",
+        "name": "Dijital Dönüşüm Destekleri",
+        "title": "Dijital Dönüşüm Destekleri",
+        "image": "assets/img/pexels-3861969.jpg",
+        "accent": "bg-violet-600/90 text-white",
+        "shortDesc": "Sanayi ve Teknoloji Bakanlığı Dijital Dönüşüm Programı, KOSGEB KOBİ Dijital Dönüşüm ve DIGITALTR.",
+        "fullDesc": "İmalat işletmelerinin ERP, MES, IoT, robotik, yapay zekâ gibi dijital teknoloji yatırımları; Sanayi ve Teknoloji Bakanlığı'nın Dijital Dönüşüm Programı (9903 sayılı Karar kapsamında öncelikli yatırım teşvik belgesi), KOSGEB KOBİ Dijital Dönüşüm Destek Programı (kredi faiz desteği) ve AB destekli DIGITALTR teknik destek projesi ile desteklenir. GOODSAN, dijital olgunluk/yol haritası raporu sonrasındaki yatırım planını hazırlar, uygun programı belirler ve başvuru ile izleme süreçlerini yürütür.",
+        "tags": [
+          "Dijital Dönüşüm Programı (9903)",
+          "KOSGEB KOBİ Dijital Dönüşüm",
+          "DIGITALTR"
+        ],
+        "benefits": {
+          "rate": "Teşvik belgesi / kredi faiz desteği",
+          "limit": "KOSGEB kredisi 1–20 milyon TL",
+          "duration": "KOSGEB 24 ay program, 36 ay vade",
+          "who": "İmalat işletmeleri (KOBİ ve büyük)",
+          "period": "Sürekli / dönemsel çağrı"
+        },
+        "criteria": [
+          "Yetkin danışmanca hazırlanmış onaylı dijital olgunluk değerlendirmesi ve yol haritası (Bakanlık: son 6 ay içinde)",
+          "Bakanlık programı: en az 5 yıldır faaliyette sermaye şirketi, ilan edilen ana faaliyet alanında",
+          "KOSGEB: NACE C (imalat) sektöründe küçük veya orta ölçekli işletme (mikro işletmeler hariç)",
+          "Yatırımın Ürün Listesi'ne uygun dijital teknoloji olması; kapasite artırımı/komple hat yenileme kapsam dışı"
+        ],
+        "programGroups": [
+          {
+            "groupName": "Sanayi ve Teknoloji Bakanlığı",
+            "items": [
+              {
+                "code": "DDP",
+                "name": "Dijital Dönüşüm Programı",
+                "desc": "Ürün Listesi'ne uygun dijital dönüşüm yatırımları öncelikli yatırım (veya 62,7 milyon TL üzeri için Stratejik Hamle) kapsamında teşvik belgesine bağlanır; işletme dijital dönüşüm merkezi niteliği kazanır.",
+                "rate": "KDV/gümrük muafiyeti, %30 yatırıma katkı, faiz desteği"
+              },
+              {
+                "code": "DIGITALTR",
+                "name": "İmalat Sanayisinin Dijital Dönüşümünün Desteklenmesi Teknik Destek Projesi",
+                "desc": "AB ve Türkiye eş finansmanlı projede imalatçılara dijital olgunluk analizi, dönüşüm danışmanlığı ve test-doğrulama hizmeti verilir.",
+                "rate": "Ücretsiz hizmet (kontenjanlı)"
+              }
+            ]
+          },
+          {
+            "groupName": "KOSGEB",
+            "items": [
+              {
+                "code": "KOSGEB",
+                "name": "KOBİ Dijital Dönüşüm Destek Programı",
+                "desc": "Onaylı olgunluk raporundaki stratejilere uygun yeni makine, teçhizat, yazılım ve donanım alımı için kullanılan yatırım kredisinin faizine geri ödemesiz destek sağlanır.",
+                "rate": "Kredi faiz desteği"
+              },
+              {
+                "code": "Kapasite",
+                "name": "Kapasite Geliştirme Destek Programı",
+                "desc": "Dönemsel başvurularla açılan programda kurumsal yazılım ve dijital dönüşüm giderleri de desteklenebilir.",
+                "rate": "Çağrı bazlı"
+              }
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "label": "Resmî Gazete 12/7/2025 (32954) – Dijital Dönüşüm Programı Uygulama Esaslarına İlişkin Tebliğde Değişiklik",
+            "url": "https://www.resmigazete.gov.tr/eskiler/2025/07/20250712-5.htm"
+          },
+          {
+            "label": "Resmî Gazete 26/7/2024 (32613) – Dijital Dönüşüm Destek Programı Uygulama Esaslarına İlişkin Tebliğ",
+            "url": "https://www.resmigazete.gov.tr/eskiler/2024/07/20240726-16.htm"
+          },
+          {
+            "label": "KOSGEB – KOBİ Dijital Dönüşüm Destek Programı Yönergesi (Rev. 05, 05.07.2026)",
+            "url": "https://webdosya.kosgeb.gov.tr/Content/Upload/Dosya/KOB%C4%B0%20Dijital%20Donusum%20DP/2026/2026.07.13/KOB%C4%B0_Dijital_D%C3%B6n%C3%BC%C5%9F%C3%BCm_Destek_Program%C4%B1_Y%C3%B6nergesi.pdf"
+          },
+          {
+            "label": "Ankara Kalkınma Ajansı – Yeni Yatırım Teşvik Sistemi (9903) sunumu, Şubat 2026",
+            "url": "https://ankaraka.org.tr/sites/default/files/article-documents/9903-yeni-yatirim-tesvik-sistemi_1.pdf"
+          },
+          {
+            "label": "Ufuk Avrupa (TÜBİTAK) – DIGITALTR Açık Çağrısı duyurusu (10.09.2026)",
+            "url": "https://ufukavrupa.org.tr/tr/haberler/digitaltr-acik-cagrisi-ile-imalat-sanayisinin-dijital-donusumune-destek"
+          }
+        ]
+      },
+      {
+        "slug": "tkdk-ipard",
+        "num": "11",
+        "name": "TKDK İPARD Hibe Destekleri",
+        "title": "TKDK İPARD III Hibe Destekleri",
+        "image": "assets/img/unsplash-1473341304170-971dccb5ac1e.jpg",
+        "accent": "bg-green-700/90 text-white",
+        "shortDesc": "AB ve Türkiye ortak fonlu IPARD III ile tarım, gıda işleme ve kırsal iş yatırımlarına %50–%75 hibe.",
+        "fullDesc": "Tarım ve Kırsal Kalkınmayı Destekleme Kurumu (TKDK), 2021-2027 IPARD III Programı kapsamında tarımsal işletmeler, gıda işleme tesisleri ve kırsal ekonomik faaliyetler için geri ödemesiz hibe sağlar. Başvurular tedbir ve sektör bazında açılan çağrılarla, TKDK il koordinatörlüklerine ve online sisteme yapılır. GOODSAN; tedbir/sektör uygunluğu, iş planı, teklif ve maliyet hazırlığı, başvuru ve ödeme talebi süreçlerinde destek verir.",
+        "tags": [
+          "IPARD III",
+          "M1 / M3 / M7",
+          "TKDK"
+        ],
+        "benefits": {
+          "rate": "%50–%75 hibe (tedbire göre)",
+          "limit": "Proje başı 5 bin–3 Mn Avro",
+          "duration": "Yatırım süresi 9–18 ay",
+          "who": "Çiftçi, gıda işletmesi, kırsal KOBİ",
+          "period": "Çağrı bazlı (açık çağrı yok)"
+        },
+        "criteria": [
+          "Yatırımın açılan çağrıdaki tedbir ve sektör kapsamında olması (IPARD III çağrıları 81 ile açık)",
+          "Uygun harcama tutarının tedbire özgü alt ve üst sınırlar içinde kalması",
+          "Kamu katkısı dışındaki payın başvuru sahibince karşılanabilmesi ve ulusal/AB standartlarının sağlanması",
+          "IPARD I-II-III boyunca yararlanıcı başına toplam uygun harcama tavanının aşılmaması"
+        ],
+        "programGroups": [
+          {
+            "groupName": "Şirketlere Yönelik IPARD III Tedbirleri",
+            "items": [
+              {
+                "code": "M1 (101)",
+                "name": "Tarımsal İşletmelerin Fiziki Varlıklarına Yönelik Yatırımlar",
+                "desc": "Süt, kırmızı et, kanatlı eti ve yumurta üreten işletmeler; proje başı 20.000–750.000 Avro (sektöre göre).",
+                "rate": "%60–%75"
+              },
+              {
+                "code": "M3 (103)",
+                "name": "Tarım ve Balıkçılık Ürünlerinin İşlenmesi ve Pazarlanması",
+                "desc": "Süt, et, kanatlı, su ürünleri, meyve-sebze ve yumurta işleme; proje başı 30.000–3.000.000 Avro (sektöre göre).",
+                "rate": "%50–%75"
+              },
+              {
+                "code": "M7 (302)",
+                "name": "Çiftlik Faaliyetlerinin Çeşitlendirilmesi ve İş Geliştirme",
+                "desc": "Bitkisel ürün işleme, arıcılık, zanaatkarlık, kırsal turizm, su ürünleri, makine parkı ve yenilenebilir enerji; 5.000–500.000 Avro.",
+                "rate": "%60–%75"
+              }
+            ]
+          },
+          {
+            "groupName": "Diğer Tedbirler",
+            "items": [
+              {
+                "code": "M4 (201)",
+                "name": "Tarım-Çevre-İklim ve Organik Tarım",
+                "desc": "Çevre dostu tarım uygulamaları için birim alan bazlı ödemeler; belirli pilot bölgelerde uygulanır.",
+                "rate": "%100"
+              },
+              {
+                "code": "LEADER (202)",
+                "name": "Yerel Kalkınma Stratejilerinin Uygulanması",
+                "desc": "Yerel eylem grupları (dernekler) üzerinden yerel kalkınma stratejileri; yeni çağrı 31.12.2026 sonrası bekleniyor.",
+                "rate": "%100"
+              }
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "label": "TKDK – IPARD III 12. Başvuru Çağrı İlanı (M1, 30.06.2026)",
+            "url": "https://www.tkdk.gov.tr/Dokuman/ipard-iii-12-basvuru-cagri-ilani-1612"
+          },
+          {
+            "label": "TKDK – IPARD III 11. Başvuru Çağrı İlanı (M3, 02.06.2026)",
+            "url": "https://www.tkdk.gov.tr/Dokuman/ipard-iii-11-basvuru-cagri-ilani-1605"
+          },
+          {
+            "label": "TKDK – IPARD III 7. Çağrı M7 (302) Başvuru Çağrı Rehberi",
+            "url": "https://www.tkdk.gov.tr/Content/File/BasvuruFiles/BasvuruPaketiHazirlamaDokumanlari/BasvuruCagriRehberi/IPARDIII/7.0/302.pdf"
+          },
+          {
+            "label": "TKDK – Başvuru Çağrı İlanları arşivi",
+            "url": "https://www.tkdk.gov.tr/ProjeIslemleri/CagriIlanArsiv"
+          },
+          {
+            "label": "TKDK – LEADER çağrı ön duyurusu (01.12.2026)",
+            "url": "https://www.tkdk.gov.tr/Duyuru/ipard-iii-programi-leader-yaklasimi-basvuru-cagri-on-duyurusu-13218"
+          }
+        ]
+      },
+      {
+        "slug": "udham",
+        "num": "12",
+        "name": "UDHAM Destekleri",
+        "title": "UDHAM Ar-Ge Destekleri",
+        "image": "assets/img/unsplash-1497366216548-37526070297c.jpg",
+        "accent": "bg-slate-600/90 text-white",
+        "shortDesc": "UAB UDHAM çağrılarıyla ulaştırma ve haberleşme Ar-Ge projelerine %75’e varan destek.",
+        "fullDesc": "UDHAM (Ulaştırma, Denizcilik ve Haberleşme Araştırmaları Merkezi Başkanlığı), Ulaştırma ve Altyapı Bakanlığı adına elektronik haberleşme, akıllı ulaşım sistemleri, raylı sistemler, denizcilik, havacılık, uzay ve uydu teknolojilerinde Ar-Ge projelerini tematik çağrılarla destekler. GOODSAN, çağrı konusuna uygun proje fikrini geliştirir, akademisyen danışman ve bursiyer gibi zorunlu unsurları kurgular, bütçe limitlerine uygun başvuru dosyasını hazırlar ve proje izleme/YMM raporlama sürecine destek verir.",
+        "tags": [
+          "UDHAM",
+          "Ulaştırma ve Altyapı Bakanlığı",
+          "Ar-Ge Çağrıları"
+        ],
+        "benefits": {
+          "rate": "En fazla %75 (kamu/üniv. %100'e kadar)",
+          "limit": "Çağrı bazlı (son çağrı 40 milyon TL)",
+          "duration": "En fazla 36 ay",
+          "who": "Şirketler, üniversiteler, kamu kurumları",
+          "period": "Çağrı bazlı (şu an açık çağrı yok)"
+        },
+        "criteria": [
+          "Türkiye'de faaliyet gösteren özel veya kamu hukuku tüzel kişisi olmak; tek başına veya ortak başvuru",
+          "Başvuru tarihinde en az 1 yıldır faaliyette olmak ve proje konusunun faaliyet alanıyla ilişkili olması",
+          "Proje personelinin en az üçte biri kadar personeli en az 1 yıldır istihdam ediyor olmak",
+          "Çağrıda istenirse en az bir akademisyen danışman ve bir lisans öğrencisi bursiyerin projede yer alması"
+        ],
+        "programGroups": [
+          {
+            "groupName": "UDHAM Ar-Ge Destek Çağrıları",
+            "items": [
+              {
+                "code": "UDHAM-RS-2025-01",
+                "name": "Raylı Sistem Teknolojileri Çağrısı",
+                "desc": "Raylı sistemlerde elektronik haberleşme, verimlilik, otonom/sürücüsüz tren ve sürdürülebilir malzeme Ar-Ge projeleri; toplam 500 milyon TL bütçe, 14.07–31.10.2025 başvuru (kapandı).",
+                "rate": "%75, proje başına ≤40 milyon TL"
+              },
+              {
+                "code": "UDHAM-EH-2024-01",
+                "name": "Herkes İçin Engelsiz Ulaşım Çağrısı",
+                "desc": "Ulaşımda erişilebilirliğe yönelik elektronik haberleşme temelli Ar-Ge projeleri (Eylül 2024, kapandı).",
+                "rate": "En fazla %75"
+              },
+              {
+                "code": "",
+                "name": "Ulaştırma Sektöründe Haberleşme Teknolojileri ve 5G Çağrıları",
+                "desc": "Ulaşım modlarında haberleşme altyapısı ve 5G mobil haberleşme altyapısı geliştirme projeleri (2023, kapandı).",
+                "rate": "En fazla %75"
+              }
+            ]
+          },
+          {
+            "groupName": "Destek Kuralları (Yönetmelik ve Usul Esaslar)",
+            "items": [
+              {
+                "code": "",
+                "name": "Desteklenen Giderler",
+                "desc": "Personel, alet-makine-yazılım-donanım (bütçenin ≤%50), danışmanlık/eğitim (≤%10) ve hizmet alımı (≤%20) giderleri desteklenir.",
+                "rate": "Gider kalemi sınırlı"
+              },
+              {
+                "code": "",
+                "name": "Ödeme ve İzleme",
+                "desc": "Ödemeler 3–6 aylık izleme dönemlerinde YMM onaylı gerçekleşme raporlarına göre yapılır; eş finansman en az %25'tir.",
+                "rate": "Harcama bazlı ödeme"
+              }
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "label": "UDHAM – UDHAM-RS-2025-01 Raylı Sistem Teknolojileri Çağrı Programı duyurusu",
+            "url": "https://udham.uab.gov.tr/duyurular/udham-rs-2025-01-rayli-sistem-teknolojileri-cagri-programi/"
+          },
+          {
+            "label": "UDHAM – Araştırma Geliştirme Projelerinin Desteklenmesine İlişkin Yönetmelik (RG 27/2/2015-29280; değ. RG 22/11/2023-32377)",
+            "url": "https://udham.uab.gov.tr/media/udham/4dbnjhed/arastirma-gelistirme-projelerinin-desteklenmesine-iliskin-yonetmelik.pdf"
+          },
+          {
+            "label": "UDHAM – Ar-Ge Projeleri Başvuru ve Değerlendirme Usul ve Esasları",
+            "url": "https://udham.uab.gov.tr/media/udham/o13dvog0/ar-ge-projeleri-basvuru-ve-degerlendirme-usul-esaslari.pdf"
+          },
+          {
+            "label": "UDHAM – Sık Sorulan Sorular",
+            "url": "https://udham.uab.gov.tr/ar-ge-destekleri/sik-sorulan-sorular/"
+          },
+          {
+            "label": "UDHAM – Duyurular",
+            "url": "https://udham.uab.gov.tr/duyurular/"
+          }
+        ]
+      },
+      {
+        "slug": "uluslararasi",
+        "num": "13",
+        "name": "Uluslararası Destek Programları",
+        "title": "Uluslararası Destek Programları",
+        "image": "assets/img/pexels-3183197.jpg",
+        "accent": "bg-indigo-600/90 text-white",
+        "shortDesc": "TÜBİTAK 1509, EUREKA (Network, Küme, Eurostars) ve Ufuk Avrupa ile uluslararası ortaklı Ar-Ge.",
+        "fullDesc": "Yurt dışı ortaklarla yürütülen Ar-Ge projelerinde Türk ortağın payı TÜBİTAK 1509, 1709 (Eurostars) ve 1719 (EUREKA Network çağrıları) ile ulusal olarak desteklenir; Türkiye'nin 2021'den beri tam ortak ülke olduğu Ufuk Avrupa'da ise fon doğrudan Avrupa Komisyonu'ndan alınır. GOODSAN, ortak/konsorsiyum kurgusu, uluslararası (İngilizce) başvuru, ulusal başvuru ve proje izleme süreçlerinde destek verir.",
+        "tags": [
+          "TÜBİTAK 1509",
+          "EUREKA 1709 / 1719",
+          "Ufuk Avrupa – EIC"
+        ],
+        "benefits": {
+          "rate": "%60 – %75 (Ufuk Avrupa %70 – %100)",
+          "limit": "1509: tek ortaklı 25 M TL",
+          "duration": "Çağrıya göre; Eurostars maks. 36 ay",
+          "who": "KOBİ, Büyük Ölçekli, Üniversite/Kamu",
+          "period": "Çağrı bazlı / Network sürekli"
+        },
+        "criteria": [
+          "Türkiye'de yerleşik sermaye şirketi olmak; üniversite ve kamu kurumları sermaye şirketi liderliğinde katılabilir",
+          "En az bir yabancı bağımsız ortakla sivil amaçlı, ticarileşme odaklı ortak Ar-Ge projesi kurgulamak",
+          "Önce uluslararası başvurudan (EUREKA etiketi / Eurostars değerlendirmesi) geçip ardından TÜBİTAK'a ulusal başvuru yapmak",
+          "Eurostars'ta konsorsiyumu Ar-Ge yapan bir KOBİ'nin koordine etmesi; EIC Accelerator'da tek başına başvuran KOBİ olmak"
+        ],
+        "programGroups": [
+          {
+            "groupName": "TÜBİTAK Uluslararası Sanayi Destekleri",
+            "items": [
+              {
+                "code": "1509",
+                "name": "Uluslararası Sanayi Ar-Ge Projeleri Destekleme Programı",
+                "desc": "EUREKA Network, EUREKA Kümeleri (ITEA, Celtic-Next, Eurogia, Smart, Xecs) ve Globalstars gibi uluslararası ortaklı projelerde Türk ortağın payı.",
+                "rate": "İlk 5 proje KOBİ %75 / Büyük %60; sonrası %60 / %40"
+              },
+              {
+                "code": "1709",
+                "name": "EUREKA-Eurostars Çağrıları",
+                "desc": "Koordinatörü Ar-Ge yapan KOBİ olan, en az iki Eurostars ülkesinden ortaklı pazara yakın projeler; Türk ortak bütçesi maks. 600.000 €, süre maks. 36 ay.",
+                "rate": "KOBİ %75, Büyük %60, kamu/üniv. %100"
+              },
+              {
+                "code": "1719",
+                "name": "EUREKA Network Tematik Çağrıları",
+                "desc": "Hafifletme, kuantum, afetlere dirençlilik, döngüsel değer, biyoteknoloji gibi temalarda yıllık EUREKA Network çağrıları.",
+                "rate": "KOBİ %75, Büyük %60, kamu/üniv. %100"
+              }
+            ]
+          },
+          {
+            "groupName": "Ufuk Avrupa (Horizon Europe 2021–2027)",
+            "items": [
+              {
+                "code": "EIC",
+                "name": "EIC Accelerator",
+                "desc": "Tek başına başvuran start-up ve KOBİ'lerin TRL 6–8 inovasyon faaliyetleri için hibe ve TRL 6–9 ölçeklenme için hisse yatırımı; kısa başvuru her zaman açık.",
+                "rate": "Hibe ≤ 2,5 M €; yatırım 1–10 M €"
+              },
+              {
+                "code": "RIA / IA",
+                "name": "Ufuk Avrupa İşbirliği Projeleri",
+                "desc": "Küme 1–6 ve diğer çağrılarda konsorsiyum halinde Araştırma-İnovasyon (RIA) ve İnovasyon (IA) projeleri; Türk kuruluşlar AB üyesiyle aynı koşullarda katılır.",
+                "rate": "RIA %100; IA %70 (kâr amacı gütmeyen %100)"
+              }
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "label": "TÜBİTAK TEYDEB – EUREKA 1509 sunumu (Ağustos 2026)",
+            "url": "https://tubitak.gov.tr/sites/default/files/2026-07/1509_web_yeni_sunum.pdf"
+          },
+          {
+            "label": "TÜBİTAK 1709-EUREKA-EUROSTARS 2026/1 Ulusal Çağrı Duyurusu",
+            "url": "https://tubitak.gov.tr/sites/default/files/2026-01/1709-EUREKA-EUROSTARS_CAGRI_DUYURUSU_20261.pdf"
+          },
+          {
+            "label": "TÜBİTAK 1719 Eureka Network Calls",
+            "url": "https://tubitak.gov.tr/en/funds/industrial/international-support-programs/1719-eureka-network-calls"
+          },
+          {
+            "label": "European Innovation Council – EIC Accelerator",
+            "url": "https://eic.ec.europa.eu/eic-funding-opportunities/eic-accelerator_en"
+          },
+          {
+            "label": "European Commission – Türkiye's association to Horizon Europe",
+            "url": "https://research-and-innovation.ec.europa.eu/strategy/strategy-research-and-innovation/europe-world/international-cooperation/association-horizon-europe/turkiye_en"
           }
         ]
       }
@@ -1383,7 +2506,7 @@
                       <div class="flex flex-col gap-1.5 text-sm font-semibold text-brand-blue">
                         <button type="button" onclick="navigateTo('hizmet-detay', null, 'tubitak')" class="text-left hover:underline">TÜBİTAK &rarr;</button>
                         <button type="button" onclick="navigateTo('hizmet-detay', null, 'uluslararasi')" class="text-left hover:underline">Uluslararası programlar &rarr;</button>
-                        <button type="button" onclick="navigateTo('hizmet-detay', null, 'dijital-donusum')" class="text-left hover:underline">Dijital dönüşüm ve bakanlık Ar-Ge &rarr;</button>
+                        <button type="button" onclick="navigateTo('hizmet-detay', null, 'dijital-donusum')" class="text-left hover:underline">Dijital dönüşüm &rarr;</button>
                       </div>
                     </div>
                   </div>
@@ -1399,7 +2522,7 @@
                       <span class="block text-[11px] font-bold uppercase tracking-wider text-brand-muted mb-2.5">İLGİLİ DESTEKLER</span>
                       <div class="flex flex-col gap-1.5 text-sm font-semibold text-brand-blue">
                         <button type="button" onclick="navigateTo('hizmet-detay', null, 'kosgeb')" class="text-left hover:underline">KOSGEB &rarr;</button>
-                        <button type="button" onclick="navigateTo('hizmet-detay', null, 'yatirim-bolgesel')" class="text-left hover:underline">Yatırım ve bölgesel destekler &rarr;</button>
+                        <button type="button" onclick="navigateTo('hizmet-detay', null, 'yatirim-tesvik')" class="text-left hover:underline">Yatırım teşvik &rarr;</button>
                         <button type="button" onclick="navigateTo('hizmet-detay', null, 'ihracat')" class="text-left hover:underline">İhracat &rarr;</button>
                         <button type="button" onclick="navigateTo('hizmet-detay', null, 'tubitak')" class="text-left hover:underline">TÜBİTAK Yeşil Dönüşüm &rarr;</button>
                       </div>
@@ -1417,7 +2540,7 @@
                       <span class="block text-[11px] font-bold uppercase tracking-wider text-brand-muted mb-2.5">İLGİLİ DESTEKLER</span>
                       <div class="flex flex-col gap-1.5 text-sm font-semibold text-brand-blue">
                         <button type="button" onclick="navigateTo('hizmet-detay', null, 'arge-tasarim-merkezi')" class="text-left hover:underline">Ar-Ge ve Tasarım Merkezi &rarr;</button>
-                        <button type="button" onclick="navigateTo('hizmet-detay', null, 'yatirim-bolgesel')" class="text-left hover:underline">Yatırım ve bölgesel destekler &rarr;</button>
+                        <button type="button" onclick="navigateTo('hizmet-detay', null, 'teknopark')" class="text-left hover:underline">Teknopark &rarr;</button>
                         <button type="button" onclick="navigateTo('hizmet-detay', null, 'tubitak')" class="text-left hover:underline">TÜBİTAK &rarr;</button>
                       </div>
                     </div>
@@ -1443,7 +2566,7 @@
               <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 reveal">
                 ${servicesData.map(s => `
                   <div role="link" tabindex="0" onclick="navigateTo('hizmet-detay', null, '${s.slug}')"
-                       class="group relative cursor-pointer rounded-2xl overflow-hidden min-h-[320px] sm:min-h-[340px] p-4 sm:p-5 flex flex-col justify-between shadow-card hover:shadow-card-hover hover:-translate-y-1 transition-all duration-300 border border-slate-200/80 ${s.num === '07' ? 'md:col-span-2 lg:col-span-3 lg:min-h-[260px]' : ''}">
+                       class="group relative cursor-pointer rounded-2xl overflow-hidden min-h-[290px] sm:min-h-[300px] p-4 sm:p-5 flex flex-col justify-between shadow-card hover:shadow-card-hover hover:-translate-y-1 transition-all duration-300 border border-slate-200/80 ${s === servicesData[servicesData.length - 1] ? 'md:col-span-2 lg:col-span-3 lg:min-h-[260px]' : ''}">
                     <!-- Renkli Stok Arka Plan Görseli -->
                     <img loading="lazy" decoding="async" src="${s.image}" alt="${s.name}"
                          class="absolute inset-0 w-full h-full object-cover object-center transition-transform duration-700 ease-out group-hover:scale-105" />
@@ -1463,7 +2586,7 @@
                     </div>
 
                     <!-- Alt Kısım: Yazıların Altında Blurlu Buzlu Cam Panel -->
-                    <div class="relative z-10 mt-auto rounded-xl bg-slate-900/55 backdrop-blur-md border border-white/20 p-5 shadow-lg transition-all duration-300 group-hover:bg-slate-900/65 ${s.num === '07' ? 'lg:max-w-2xl' : ''}">
+                    <div class="relative z-10 mt-auto rounded-xl bg-slate-900/55 backdrop-blur-md border border-white/20 p-5 shadow-lg transition-all duration-300 group-hover:bg-slate-900/65 ${s === servicesData[servicesData.length - 1] ? 'lg:max-w-2xl' : ''}">
                       <h3 class="text-lg sm:text-xl font-bold text-white leading-snug mb-2">${s.name}</h3>
                       <p class="text-sm text-white/85 leading-relaxed mb-3.5">${s.shortDesc}</p>
                       <span class="text-xs sm:text-sm font-semibold text-sky-200 group-hover:text-white inline-flex items-center gap-1.5 transition-colors">
@@ -1695,7 +2818,7 @@
               </div>
 
               <span class="text-xs font-bold tracking-wider uppercase text-brand-blue">DESTEK ALANI ${s.num}</span>
-              <h1 class="text-3xl sm:text-4xl font-extrabold text-brand-dark mt-2">${s.name} Destekleri</h1>
+              <h1 class="text-3xl sm:text-4xl font-extrabold text-brand-dark mt-2">${s.title || s.name}</h1>
               <p class="text-brand-muted mt-4 max-w-3xl leading-relaxed">${s.fullDesc}</p>
               <div class="mt-7">
                 <button type="button" onclick="navigateTo('iletisim')"
@@ -1782,6 +2905,19 @@
               `).join('')}
             </div>
           </section>
+
+          ${s.sources && s.sources.length ? `
+          <section id="detay-kaynaklar" class="py-10 bg-brand-bg border-b border-brand-border/70">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+              <h2 class="text-base font-bold text-brand-dark mb-1">Resmi kaynaklar</h2>
+              <p class="text-xs text-brand-muted mb-4">Oranlar ve üst limitler çağrı dönemine göre değişebilir; güncel koşullar için resmi duyuruları esas alın.</p>
+              <ul class="flex flex-wrap gap-2">
+                ${s.sources.map(src => `
+                  <li><a href="${src.url}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-white border border-brand-border text-xs font-medium text-brand-slate hover:text-brand-blue hover:border-brand-blue transition-colors">${src.label} <span aria-hidden="true">&nearr;</span></a></li>
+                `).join('')}
+              </ul>
+            </div>
+          </section>` : ''}
 
           <!-- 5 Adımlı Süreç -->
           <section id="detay-surec" class="scroll-mt-24 py-14 bg-white border-b border-brand-border/70">
@@ -2176,6 +3312,8 @@
       }
     }
 
+    // Eski hizmet adresleri -> yeni sayfa
+    const LEGACY_SERVICE_SLUGS = { 'yatirim-bolgesel': 'yatirim-tesvik' };
     const ROUTES = ['anasayfa', 'hizmetlerimiz', 'hizmet-detay', 'hakkimizda', 'aktiviteler', 'iletisim'];
     const ROUTE_TITLES = {
       anasayfa: 'GOODSAN | Ar-Ge, Hibe ve Teşvik Danışmanlığı',
@@ -2200,7 +3338,8 @@
       const h = decodeURIComponent(path || '').replace(/^[#\/]+/, '').replace(/index\.html$/, '').replace(/\/+$/, '');
       if (!h) return { route: 'anasayfa', known: true };
       const m = h.match(/^hizmet[\/-](.+)$/);
-      if (m && servicesData.some(s => s.slug === m[1])) return { route: 'hizmet-detay', slug: m[1], known: true };
+      const slug = m && (LEGACY_SERVICE_SLUGS[m[1]] || m[1]);
+      if (slug && servicesData.some(s => s.slug === slug)) return { route: 'hizmet-detay', slug, known: true };
       if (ROUTES.includes(h) && h !== 'hizmet-detay') return { route: h, known: true };
       return { route: 'anasayfa', known: false };
     }
@@ -2225,7 +3364,7 @@
     function updateDocumentTitle() {
       if (currentRoute === 'hizmet-detay') {
         const svc = servicesData.find(s => s.slug === currentServiceSlug);
-        document.title = (svc ? svc.name : 'Hizmet Detayı') + ' | GOODSAN';
+        document.title = (svc ? (svc.title || svc.name) : 'Hizmet Detayı') + ' | GOODSAN';
       } else {
         document.title = ROUTE_TITLES[currentRoute] || ROUTE_TITLES.anasayfa;
       }
