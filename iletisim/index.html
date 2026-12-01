@@ -1896,7 +1896,6 @@
       {
         name: 'Galip Çapçı',
         role: 'Ar-Ge Projeleri Yöneticisi',
-        company: 'Akana',
         photo: 'assets/people/galip-capci.jpg',
         quote: 'Sara Gemalmaz\'dan Ar-Ge Merkezimizin teknik sürdürme danışmanlığı konusunda 4 yıl boyunca destek aldık. Profesyonel ve çözüm odaklı yaklaşımları, konulara hakimiyeti ve deneyimi ile Ar-Ge Merkezimizin sağlıklı olarak yönetilmesine ve daha fazla gelişim göstermesine olumlu katkıları olmuştur.'
       },
@@ -3087,7 +3086,7 @@
                       <img loading="lazy" decoding="async" src="${t.photo}" alt="${t.name}" width="56" height="56" class="w-14 h-14 rounded-full object-cover border-2 border-white shadow-sm" />
                       <div class="flex-1 min-w-0">
                         <div class="font-bold text-brand-dark text-sm">${t.name}</div>
-                        <div class="text-xs text-brand-muted">${t.role} · ${t.company}</div>
+                        <div class="text-xs text-brand-muted">${t.role}${t.company ? ` · ${t.company}` : ''}</div>
                       </div>
                     </figcaption>
                   </figure>
