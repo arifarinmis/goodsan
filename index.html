@@ -737,7 +737,7 @@
         meta: 'Son başvuru: 15.12.2026',
         actionLabel: 'Detaylar',
         image: 'https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=800&q=80',
-        content: 'KOSGEB Yeşil Sanayi Destek Programı kapsamında KOBİ\'lerin enerji verimliliği ve yenilenebilir enerji yatırımlarına yönelik destek üst limitleri güncellendi. Uygunluk analizi ve başvuru dosyası hazırlığı için ücretsiz ön analiz formumuzdan bize ulaşabilirsiniz.'
+        content: 'KOSGEB Yeşil Sanayi Destek Programı kapsamında KOBİ\'lerin enerji verimliliği ve yenilenebilir enerji yatırımlarına yönelik destek üst limitleri güncellendi. Uygunluk analizi ve başvuru dosyası hazırlığı için telefon, WhatsApp veya e-posta üzerinden bize ulaşabilirsiniz.'
       },
       {
         id: 'act-3',
@@ -827,7 +827,6 @@
     let activeCallIndex = 0;
     let activeActivityFilter = 'Tümü';
     let isMarqueePaused = false;
-    let preselectedContactService = '';
 
     /* -----------------------------------------------------------
        8. YARDIMCI FONKSİYONLAR
@@ -1009,7 +1008,6 @@
     }
 
     function goToContactWithService(serviceLabel) {
-      preselectedContactService = serviceLabel;
       navigateTo('iletisim');
     }
 
@@ -1939,65 +1937,9 @@
           </section>
 
           <section class="py-14 bg-white">
-            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-10">
-              <!-- Sol: Uygunluk Formu -->
-              <div class="lg:col-span-7">
-                <div id="contact-form-wrapper" class="p-6 sm:p-8 rounded-2xl bg-white border border-brand-border shadow-card">
-                  <h2 class="text-xl font-bold text-brand-dark">Ücretsiz Hibe ve Teşvik Uygunluk Formu</h2>
-                  <p class="text-xs text-brand-muted mt-1 mb-6">Yaklaşık 1 dakika • Aksi belirtilmedikçe tüm alanlar zorunludur.</p>
-
-                  <form id="goodsan-contact-form" onsubmit="handleContactSubmit(event)" class="space-y-4">
-                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                      <div>
-                        <label class="block text-xs font-semibold text-brand-slate mb-1.5">Ad soyad *</label>
-                        <input type="text" required placeholder="Örn: Ahmet Yılmaz" class="w-full px-4 py-2.5 rounded-xl border border-brand-border text-sm focus:outline-none focus:border-brand-blue focus:ring-2 focus:ring-brand-soft" />
-                      </div>
-                      <div>
-                        <label class="block text-xs font-semibold text-brand-slate mb-1.5">Firma unvanı *</label>
-                        <input type="text" required placeholder="Firma Adı A.Ş. / Ltd. Şti." class="w-full px-4 py-2.5 rounded-xl border border-brand-border text-sm focus:outline-none focus:border-brand-blue focus:ring-2 focus:ring-brand-soft" />
-                      </div>
-                    </div>
-
-                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                      <div>
-                        <label class="block text-xs font-semibold text-brand-slate mb-1.5">Telefon *</label>
-                        <input type="tel" required placeholder="05XX XXX XX XX" class="w-full px-4 py-2.5 rounded-xl border border-brand-border text-sm focus:outline-none focus:border-brand-blue focus:ring-2 focus:ring-brand-soft" />
-                        <span class="block text-[11px] text-brand-muted mt-1">Ön analiz için sizi bu numaradan arayacağız.</span>
-                      </div>
-                      <div>
-                        <label class="block text-xs font-semibold text-brand-slate mb-1.5">E-posta *</label>
-                        <input type="email" required placeholder="ornek@firma.com" class="w-full px-4 py-2.5 rounded-xl border border-brand-border text-sm focus:outline-none focus:border-brand-blue focus:ring-2 focus:ring-brand-soft" />
-                      </div>
-                    </div>
-
-                    <div>
-                      <label class="block text-xs font-semibold text-brand-slate mb-1.5">İlgilendiğiniz destek alanı (isteğe bağlı)</label>
-                      <select id="contact-service-select" class="w-full px-4 py-2.5 rounded-xl border border-brand-border text-sm bg-white focus:outline-none focus:border-brand-blue focus:ring-2 focus:ring-brand-soft">
-                        <option value="">Seçiniz / Emin değilim</option>
-                        ${servicesData.map(s => `<option value="${s.name}" ${preselectedContactService.includes(s.name) ? 'selected' : ''}>${s.name}</option>`).join('')}
-                        ${preselectedContactService && !servicesData.some(s => preselectedContactService.includes(s.name)) ? `<option value="${preselectedContactService}" selected>${preselectedContactService}</option>` : ''}
-                      </select>
-                    </div>
-
-                    <div>
-                      <label class="block text-xs font-semibold text-brand-slate mb-1.5">Proje veya yatırım konunuz (isteğe bağlı)</label>
-                      <textarea rows="4" placeholder="Planladığınız yatırım, ürün geliştirme veya Ar-Ge çalışmasından kısaca bahsedin..." class="w-full px-4 py-2.5 rounded-xl border border-brand-border text-sm focus:outline-none focus:border-brand-blue focus:ring-2 focus:ring-brand-soft"></textarea>
-                    </div>
-
-                    <label class="flex items-start gap-2.5 text-xs text-brand-muted cursor-pointer pt-1">
-                      <input type="checkbox" required class="mt-0.5 rounded border-brand-border text-brand-blue focus:ring-brand-blue" />
-                      <span><button type="button" onclick="openLegalModal('kvkk')" class="text-brand-blue underline font-medium">KVKK Aydınlatma Metni</button>'ni okudum; kişisel verilerimin başvurumun değerlendirilmesi amacıyla işlenmesini kabul ediyorum.</span>
-                    </label>
-
-                    <button type="submit" class="w-full sm:w-auto px-7 py-3.5 rounded-xl bg-brand-blue hover:bg-brand-blueHover text-white text-sm font-semibold shadow-sm transition-all">
-                      Ön analiz talebini gönder
-                    </button>
-                  </form>
-                </div>
-              </div>
-
-              <!-- Sağ: İletişim Bilgileri & Süreç -->
-              <div class="lg:col-span-5 space-y-6">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-2 gap-6 items-start">
+              <!-- İletişim Bilgileri & Süreç -->
+              <div class="contents">
                 <div class="p-6 rounded-2xl bg-brand-bg border border-brand-border space-y-5">
                   <div>
                     <span class="text-xs font-bold uppercase tracking-wider text-brand-muted">Merkez Ofis</span>
@@ -2025,7 +1967,7 @@
                   <ol class="space-y-4">
                     <li class="flex items-start gap-3">
                       <span class="w-6 h-6 rounded-full bg-brand-soft text-brand-blue text-xs font-bold flex items-center justify-center shrink-0">1</span>
-                      <span class="text-sm text-brand-slate"><strong>1 iş günü içinde</strong> sizi arıyoruz ve uygun görüşme saatini netleştiriyoruz.</span>
+                      <span class="text-sm text-brand-slate">Bize ulaştığınızda <strong>1 iş günü içinde</strong> dönüş yapıyor ve uygun görüşme saatini netleştiriyoruz.</span>
                     </li>
                     <li class="flex items-start gap-3">
                       <span class="w-6 h-6 rounded-full bg-brand-soft text-brand-blue text-xs font-bold flex items-center justify-center shrink-0">2</span>
@@ -2053,30 +1995,6 @@
           </section>
         </div>
       `;
-    }
-
-    function handleContactSubmit(e) {
-      e.preventDefault();
-      const wrapper = document.getElementById('contact-form-wrapper');
-      wrapper.innerHTML = `
-        <div class="py-10 text-center space-y-4">
-          <div class="w-14 h-14 rounded-2xl bg-brand-soft text-brand-blue flex items-center justify-center mx-auto">
-            <svg class="w-7 h-7" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
-              <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
-            </svg>
-          </div>
-          <h3 class="text-2xl font-bold text-brand-dark">Ön Analiz Talebiniz Alındı</h3>
-          <p class="text-sm text-brand-muted max-w-md mx-auto leading-relaxed">
-            Teşekkür ederiz. Talebiniz <strong>GOODSAN</strong> danışmanlık ekibine iletildi. En geç <strong>1 iş günü içinde</strong> telefon veya e-posta üzerinden sizinle iletişime geçeceğiz.
-          </p>
-          <div class="pt-3">
-            <button type="button" onclick="navigateTo('anasayfa')" class="px-6 py-2.5 rounded-xl bg-brand-slate hover:bg-brand-dark text-white text-sm font-semibold transition-colors">
-              Anasayfaya Dön
-            </button>
-          </div>
-        </div>
-      `;
-      showToast('Ön analiz talebiniz başarıyla gönderildi.');
     }
 
     /* -----------------------------------------------------------
