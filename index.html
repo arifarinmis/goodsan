@@ -2072,17 +2072,15 @@
     function initSmoothScroll() {
       if (typeof Lenis !== 'undefined' && !prefersReducedMotion) {
         lenisInstance = new Lenis({
-          duration: 1.35,
           easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
           orientation: 'vertical',
           gestureOrientation: 'vertical',
           smoothWheel: true,
-          wheelMultiplier: 0.85,
+          wheelMultiplier: 1,
           touchMultiplier: 1.6,
-          lerp: 0.075,
+          lerp: 0.12,
           autoRaf: true,
         });
-        lenisInstance.on('scroll', updateHeaderAppearance);
       } else {
         document.documentElement.classList.add('scroll-smooth');
       }
@@ -2291,7 +2289,16 @@
       // Logoları yerleştir
       document.getElementById('footer-logo-container').innerHTML = getGoodsanLogo('light', 'footer');
       initSmoothScroll();
-      window.addEventListener('scroll', updateHeaderAppearance, { passive: true });
+      // Header'ı yalnızca görünümü değişmesi gerektiğinde güncelle (kare başına en fazla bir kontrol)
+      let headerCheckQueued = false;
+      window.addEventListener('scroll', () => {
+        if (headerCheckQueued) return;
+        headerCheckQueued = true;
+        requestAnimationFrame(() => {
+          headerCheckQueued = false;
+          if (getHeaderMode() !== lastHeaderTheme) updateHeaderAppearance();
+        });
+      }, { passive: true });
 
       // Masaüstü Dropdown, Mobil Menü ve Footer Hizmet Linklerini Doldur
       document.getElementById('desktop-services-dropdown').innerHTML = servicesData.map(s => `
