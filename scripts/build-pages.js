@@ -34,6 +34,10 @@ for (const s of servicesData) {
   });
 }
 
+// Version tag for the stylesheet so browsers fetch the new CSS after each change.
+const CSS_VERSION = require('crypto').createHash('md5')
+  .update(fs.readFileSync(path.join(ROOT, 'assets/styles.css'))).digest('hex').slice(0, 8);
+
 const escapeAttr = (t) => t.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;');
 
 function render({ base, title, description, canonical }) {
@@ -41,7 +45,8 @@ function render({ base, title, description, canonical }) {
     .replaceAll('{{BASE}}', base)
     .replaceAll('{{TITLE}}', escapeAttr(title))
     .replaceAll('{{DESCRIPTION}}', escapeAttr(description))
-    .replaceAll('{{CANONICAL}}', canonical);
+    .replaceAll('{{CANONICAL}}', canonical)
+    .replace('href="assets/styles.css"', `href="assets/styles.css?v=${CSS_VERSION}"`);
 }
 
 for (const page of pages) {
