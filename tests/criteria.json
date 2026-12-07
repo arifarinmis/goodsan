@@ -39,7 +39,7 @@
     { "id": "C5", "area": "Code", "title": "Images optimised", "auto": "Every image file under 200 KB" },
     { "id": "C6", "area": "Code", "title": "Build is clean and committed", "auto": "npm run build succeeds and the committed pages match a fresh build" },
     { "id": "C7", "area": "Code", "title": "No console errors", "auto": "No script errors or console errors on any page" },
-    { "id": "C8", "area": "Code", "title": "Third-party scripts safe", "auto": "Every external script has an integrity hash" },
+    { "id": "C8", "area": "Code", "title": "Third-party scripts safe", "auto": "Every external script has an integrity hash (analytics loaded with defer, such as Umami, excepted)" },
     { "id": "C9", "area": "Code", "title": "Links not broken", "auto": "Internal links resolve; external links do not return 404, 410 or a DNS error" },
     { "id": "C10", "area": "Code", "title": "SEO basics", "auto": "Lighthouse SEO 90 or more; schema.org data parses and matches the site's contact email" },
     { "id": "C11", "area": "Code", "title": "Single source for shared data", "manual": true },

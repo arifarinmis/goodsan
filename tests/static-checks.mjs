@@ -67,7 +67,11 @@ const livePages = pages.filter((p) => !legacySlugs.includes(p));
 // C8: external scripts carry an integrity hash.
 {
   const ext = [...template.matchAll(/<script[^>]*src="(https?:[^"]+)"[^>]*>/g)];
-  const bad = ext.filter((m) => !/integrity=/.test(m[0])).map((m) => m[1]);
+  // Analytics scripts that change over time can't carry a fixed hash; they are allowed if loaded with defer/async.
+  const NO_SRI_OK = /^https:\/\/(cloud\.umami\.is|plausible\.io)\//;
+  const bad = ext
+    .filter((m) => !/integrity=/.test(m[0]) && !(NO_SRI_OK.test(m[1]) && /\s(defer|async)[\s>=]/.test(m[0])))
+    .map((m) => m[1]);
   add('C8', bad.length === 0, bad.length ? `No integrity hash: ${bad.join(', ')}` : `${ext.length} external scripts, all with integrity`);
 }
 
