@@ -29,7 +29,7 @@ const servicesData = vm.runInNewContext(template.slice(start + 'const servicesDa
 for (const s of servicesData) {
   pages.push({
     path: `hizmet/${s.slug}/`,
-    title: `${s.title || s.name} | GOODSAN`,
+    title: `${s.seoTitle || s.title || s.name} | GOODSAN`,
     description: s.shortDesc,
   });
 }
