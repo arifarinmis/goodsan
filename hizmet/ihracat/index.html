@@ -317,10 +317,10 @@
           </div>
           <a href="iletisim/" onclick="navigateTo('iletisim'); closeMobileMenu(); return false;" class="block px-4 py-3 rounded-xl text-base font-semibold text-brand-dark hover:bg-brand-bg">İletişim</a>
           <div class="pt-3 px-2">
-            <button type="button" data-umami-event="CTA click" data-umami-event-location="mobile-menu" onclick="navigateTo('iletisim'); closeMobileMenu();"
-                    class="w-full py-3 px-5 rounded-xl bg-brand-blue hover:bg-brand-blueHover text-white font-semibold text-center shadow-sm">
+            <a href="https://wa.me/905546597684?text=Merhaba%20%C4%B0nomax%20Dan%C4%B1%C5%9Fmanl%C4%B1k%2C%20%C3%BCcretsiz%20%C3%B6n%20analiz%20talep%20etmek%20istiyorum.%0A%0A%C4%B0lgilendi%C4%9Fim%20destek%3A%20Hen%C3%BCz%20emin%20de%C4%9Filim%0AFirma%20ad%C4%B1%3A%20%0ASekt%C3%B6r%20%2F%20%C5%9Fehir%3A%20%0AK%C4%B1saca%20projem%20%2F%20yat%C4%B1r%C4%B1m%20plan%C4%B1m%3A%20" target="_blank" rel="noopener noreferrer" data-umami-event="CTA click" data-umami-event-location="mobile-menu" data-umami-event-channel="whatsapp" onclick="closeMobileMenu();"
+                    class="block text-center w-full py-3 px-5 rounded-xl bg-brand-blue hover:bg-brand-blueHover text-white font-semibold text-center shadow-sm">
               Ücretsiz Ön Analiz
-            </button>
+            </a>
           </div>
         </div>
       </div>
@@ -2155,7 +2155,7 @@
         <p class="text-slate-700 leading-relaxed">${act.content}</p>
       `, `
         <button type="button" onclick="closeModal()" class="px-4 py-2 rounded-xl border border-brand-border bg-white text-sm font-medium text-brand-slate hover:bg-slate-50">Kapat</button>
-        <button type="button" onclick="closeModal(); navigateTo data-umami-event="CTA click" data-umami-event-location="activity-modal"('iletisim');" class="px-5 py-2 rounded-xl bg-brand-blue hover:bg-brand-blueHover text-white text-sm font-semibold">Ücretsiz Ön Analiz İste</button>
+        <a href="${waPreAnalysisUrl(act.title)}" target="_blank" rel="noopener noreferrer" data-umami-event="CTA click" data-umami-event-location="activity-modal" data-umami-event-channel="whatsapp" onclick="closeModal();" class="inline-block text-center px-5 py-2 rounded-xl bg-brand-blue hover:bg-brand-blueHover text-white text-sm font-semibold">Ücretsiz Ön Analiz İste</a>
       `);
     }
 
@@ -2277,10 +2277,10 @@
 
       if (actionsBox) {
         actionsBox.innerHTML = `
-          <button type="button" data-umami-event="CTA click" data-umami-event-location="open-call" onclick="navigateTo('iletisim')"
-                  class="px-5 py-2.5 rounded-xl bg-brand-blue hover:bg-brand-blueHover text-white text-xs sm:text-sm font-semibold shadow-sm transition-colors whitespace-nowrap">
+          <a href="${waPreAnalysisUrl(call.title)}" target="_blank" rel="noopener noreferrer" data-umami-event="CTA click" data-umami-event-location="open-call" data-umami-event-channel="whatsapp"
+                  class="inline-block text-center px-5 py-2.5 rounded-xl bg-brand-blue hover:bg-brand-blueHover text-white text-xs sm:text-sm font-semibold shadow-sm transition-colors whitespace-nowrap">
             Ön analiz iste
-          </button>
+          </a>
           <button type="button" onclick="navigateTo('hizmet-detay', null, '${call.serviceSlug}')"
                   class="text-xs sm:text-sm font-semibold text-brand-slate hover:text-brand-blue underline underline-offset-4 transition-colors whitespace-nowrap">
             Detaylar
@@ -2343,7 +2343,7 @@
 
                 <!-- Sağ: Modern İki Katmanlı İletişime Geçin Butonu -->
                 <div class="shrink-0 lg:mb-1">
-                  <button type="button" data-umami-event="CTA click" data-umami-event-location="home-hero" onclick="navigateTo('iletisim')"
+                  <a href="${waPreAnalysisUrl()}" target="_blank" rel="noopener noreferrer" data-umami-event="CTA click" data-umami-event-location="home-hero" data-umami-event-channel="whatsapp"
                           class="group relative inline-flex items-center gap-5 px-7 py-4 rounded-xl bg-brand-blue hover:bg-brand-blueHover text-white font-display shadow-[0_14px_34px_-8px_rgba(37,99,235,0.6)] ring-1 ring-white/25 hover:ring-white/45 transition-all duration-300 hover:-translate-y-0.5">
                     <span class="flex flex-col items-start text-left leading-tight">
                       <span class="text-xs font-bold uppercase tracking-[0.2em] text-white">Ücretsiz Ön Analiz</span>
@@ -2354,7 +2354,7 @@
                         <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
                       </svg>
                     </span>
-                  </button>
+                  </a>
                 </div>
               </div>
             </div>
@@ -2418,10 +2418,10 @@
 
                     <!-- Sağ: Ön Analiz İste & Detaylar -->
                     <div id="active-call-actions" class="flex items-center gap-4 shrink-0">
-                      <button type="button" data-umami-event="CTA click" data-umami-event-location="open-call" onclick="navigateTo('iletisim')"
-                              class="px-5 py-2.5 rounded-xl bg-brand-blue hover:bg-brand-blueHover text-white text-xs sm:text-sm font-semibold shadow-sm transition-colors whitespace-nowrap">
+                      <a href="${waPreAnalysisUrl(firstCall.title)}" target="_blank" rel="noopener noreferrer" data-umami-event="CTA click" data-umami-event-location="open-call" data-umami-event-channel="whatsapp"
+                              class="inline-block text-center px-5 py-2.5 rounded-xl bg-brand-blue hover:bg-brand-blueHover text-white text-xs sm:text-sm font-semibold shadow-sm transition-colors whitespace-nowrap">
                         Ön analiz iste
-                      </button>
+                      </a>
                       <button type="button" onclick="navigateTo('hizmet-detay', null, '${firstCall.serviceSlug}')"
                               class="text-xs sm:text-sm font-semibold text-brand-slate hover:text-brand-blue underline underline-offset-4 transition-colors whitespace-nowrap">
                         Detaylar
@@ -2773,9 +2773,9 @@
               <!-- Yönlendirme Bandı -->
               <div class="mt-8 p-4 sm:p-5 rounded-2xl bg-white border border-brand-border flex flex-col sm:flex-row sm:items-center justify-between gap-4">
                 <p class="text-sm text-brand-slate font-medium">Hangi alanın size uygun olduğundan emin değil misiniz? Projenizi birlikte değerlendirelim.</p>
-                <button type="button" data-umami-event="CTA click" data-umami-event-location="services-band" onclick="navigateTo('iletisim')" class="shrink-0 px-5 py-2.5 rounded-xl bg-brand-blue hover:bg-brand-blueHover text-white text-xs font-semibold transition-colors">
+                <a href="${waPreAnalysisUrl()}" target="_blank" rel="noopener noreferrer" data-umami-event="CTA click" data-umami-event-location="services-band" data-umami-event-channel="whatsapp" class="inline-block text-center shrink-0 px-5 py-2.5 rounded-xl bg-brand-blue hover:bg-brand-blueHover text-white text-xs font-semibold transition-colors">
                   Ücretsiz Ön Analiz
-                </button>
+                </a>
               </div>
             </div>
           </section>
@@ -2884,10 +2884,10 @@
               <h1 class="text-3xl sm:text-4xl font-extrabold text-brand-dark mt-2">${s.title || s.name}</h1>
               <p class="text-brand-muted mt-4 max-w-3xl leading-relaxed">${s.fullDesc}</p>
               <div class="mt-7">
-                <button type="button" data-umami-event="CTA click" data-umami-event-location="service-detail" data-umami-event-service="${s.slug}" onclick="navigateTo('iletisim')"
-                        class="px-6 py-3 rounded-xl bg-brand-blue hover:bg-brand-blueHover text-white text-sm font-semibold shadow-sm">
+                <a href="${waPreAnalysisUrl(s.title || s.name)}" target="_blank" rel="noopener noreferrer" data-umami-event="CTA click" data-umami-event-location="service-detail" data-umami-event-channel="whatsapp" data-umami-event-service="${s.slug}"
+                        class="inline-block text-center px-6 py-3 rounded-xl bg-brand-blue hover:bg-brand-blueHover text-white text-sm font-semibold shadow-sm">
                   Ücretsiz Ön Analiz
-                </button>
+                </a>
               </div>
             </div>
           </section>
@@ -3014,7 +3014,7 @@
             </div>
           </section>
 
-          ${renderBottomCtaBanner(`${s.name} projeniz için ücretsiz ön analiz`)}
+          ${renderBottomCtaBanner(`${s.name} projeniz için ücretsiz ön analiz`, s.title || s.name)}
         </div>
       `;
     }
@@ -3335,7 +3335,15 @@
       `;
     }
 
-    function renderBottomCtaBanner(title) {
+    // "Ücretsiz Ön Analiz" butonları: WhatsApp'ı hazır bir ön analiz mesajıyla açar.
+    function waPreAnalysisUrl(topic) {
+      const msg = 'Merhaba İnomax Danışmanlık, ücretsiz ön analiz talep etmek istiyorum.\n\n' +
+        'İlgilendiğim destek: ' + (topic || 'Henüz emin değilim') + '\n' +
+        'Firma adı: \nSektör / şehir: \nKısaca projem / yatırım planım: ';
+      return 'https://wa.me/905546597684?text=' + encodeURIComponent(msg);
+    }
+
+    function renderBottomCtaBanner(title, topic) {
       return `
         <section class="bg-brand-slate text-white py-16">
           <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6">
@@ -3345,10 +3353,10 @@
                 Yatırımınızı, Ar-Ge fikrinizi veya yeşil dönüşüm planınızı değerlendirelim; size en uygun hibe ve teşvik yol haritasını ücretsiz çıkaralım.
               </p>
             </div>
-            <button type="button" data-umami-event="CTA click" data-umami-event-location="bottom-banner" onclick="navigateTo('iletisim')"
-                    class="shrink-0 px-7 py-3.5 rounded-xl bg-brand-blue hover:bg-brand-blueHover text-white text-sm font-semibold shadow-md transition-all">
+            <a href="${waPreAnalysisUrl(topic)}" target="_blank" rel="noopener noreferrer" data-umami-event="CTA click" data-umami-event-location="bottom-banner" data-umami-event-channel="whatsapp"
+                    class="inline-block text-center shrink-0 px-7 py-3.5 rounded-xl bg-brand-blue hover:bg-brand-blueHover text-white text-sm font-semibold shadow-md transition-all">
               Ücretsiz Ön Analiz &rarr;
-            </button>
+            </a>
           </div>
         </section>
       `;
