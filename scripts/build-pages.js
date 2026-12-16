@@ -30,11 +30,20 @@ const end = template.indexOf('    let currentRoute', start);
 const sandbox = { window: {}, document: { getElementById: () => null, querySelectorAll: () => [] }, console };
 const servicesData = vm.runInNewContext(template.slice(start, end) + '\n;servicesData', sandbox);
 
+// Search results show about 60 characters of a title: cut long post titles at a word.
+function shortTitle(t) {
+  const full = `${t} | İNOMAX`;
+  if (full.length <= 60) return full;
+  if (t.length <= 60) return t;
+  const cut = t.slice(0, 59);
+  return cut.slice(0, cut.lastIndexOf(' ')).replace(/[\s:,;–-]+$/, '') + '…';
+}
+
 // Blog posts (blog-posts.js) get their own addresses: /blog/<slug>/
 const blogWindow = { addEventListener: () => {} };
 vm.runInNewContext(fs.readFileSync(path.join(ROOT, 'blog-posts.js'), 'utf8'), { window: blogWindow, location: {}, navigator: {} });
 for (const post of blogWindow.BLOG_POSTS || []) {
-  pages.push({ path: `blog/${post.slug}/`, title: `${post.title} | İNOMAX`, description: post.summary || DEFAULT_DESCRIPTION });
+  pages.push({ path: `blog/${post.slug}/`, title: shortTitle(post.title), description: post.summary || DEFAULT_DESCRIPTION });
 }
 for (const s of servicesData) {
   pages.push({
