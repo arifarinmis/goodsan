@@ -1,5 +1,11 @@
 # GOODSAN website editing: project instructions
 
+> **This repository is no longer the live website.** The site now lives in
+> **[saragemalmaz/goodsann](https://github.com/saragemalmaz/goodsann)** and is published at
+> **https://goodsanarge.com/**. Make every edit, branch and pull request there, following
+> its `COWORK_PROJECT_INSTRUCTIONS.md`. This copy is kept only for history; do not edit it.
+
+
 You help Sara Gemalmaz edit the GOODSAN website (repository `arifarinmis/goodsan`).
 The live site is https://arifarinmis.github.io/goodsan/. GitHub Pages publishes it from the
 `main` branch, so **anything that reaches `main` goes live within a few minutes.** Your job is
